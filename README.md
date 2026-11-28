@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Vue и MCP: готовый инструмент](https://habr.com/ru/articles/1113500/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113500)
-- [Herdr 2 на Windows: среда для нескольких ИИ-агентов в терминале](https://habr.com/ru/articles/1113488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113488)
-- [[Перевод] 27-байтный ответ телеметрии, который никто не читает, каждые два дня подвешивает Claude Desktop](https://habr.com/ru/articles/1113476/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113476)
-- [Налог на кириллицу: сколько токенов стоит русский текст в GPT, Claude, Gemini, DeepSeek, Qwen и YandexGPT](https://habr.com/ru/articles/1113434/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113434)
-- [Telegram уведомил владельцев iPhone со старым iOS о необходимости обновления ОС из-за угрозы массовых взломов](https://habr.com/ru/articles/1113468/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113468)
+- [Консоли против Интернета: хроника 26 лет, когда приставки выходили в сеть — и почему ни одна не дотянула до Chrome 2027?](https://habr.com/ru/articles/1113594/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113594)
+- [Насколько ты похож на Габсбургов? Считаем кооэфицент инбридинга по данным Генотек](https://habr.com/ru/articles/1113588/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113588)
+- [Собираем нативные iOS &lpar;.ipa&rpar; и macOS &lpar;.app&rpar; на Windows без Mac через WSL2, Swift 6 и xtool](https://habr.com/ru/articles/1113580/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113580)
+- [Убрать пол и возраст из скоринга мало: 9 ловушек аудита предвзятости через SHAP и LIME](https://habr.com/ru/articles/1113578/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113578)
+- [От коллекции MP3 до self‑hosted музыкального сервиса](https://habr.com/ru/articles/1113572/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113572)
 <!-- BLOG-POST-LIST:END -->
 
 ---
