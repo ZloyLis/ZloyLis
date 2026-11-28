@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Консоли против Интернета: хроника 26 лет, когда приставки выходили в сеть — и почему ни одна не дотянула до Chrome 2027?](https://habr.com/ru/articles/1113594/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113594)
-- [Насколько ты похож на Габсбургов? Считаем кооэфицент инбридинга по данным Генотек](https://habr.com/ru/articles/1113588/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113588)
-- [Собираем нативные iOS &lpar;.ipa&rpar; и macOS &lpar;.app&rpar; на Windows без Mac через WSL2, Swift 6 и xtool](https://habr.com/ru/articles/1113580/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113580)
-- [Убрать пол и возраст из скоринга мало: 9 ловушек аудита предвзятости через SHAP и LIME](https://habr.com/ru/articles/1113578/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113578)
-- [От коллекции MP3 до self‑hosted музыкального сервиса](https://habr.com/ru/articles/1113572/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113572)
+- [Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз](https://habr.com/ru/articles/1113634/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113634)
+- [Почтовый клиент, файловый менеджер и панель разработчика, написанные на русском языке программирования Сфера](https://habr.com/ru/articles/1113624/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113624)
+- [AI для PHP‑разработчиков. Часть 9: Model Context Protocol &lpar;MCP&rpar; или как подключить AI к существующему PHP‑приложению](https://habr.com/ru/articles/1113612/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113612)
+- [kvaps as a service. Теперь у каждого есть свой наслопленный Андрей Квапил](https://habr.com/ru/companies/aenix/articles/1113614/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113614)
+- [[Перевод] Откуда берутся хорошие идеи](https://habr.com/ru/articles/1068224/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1068224)
 <!-- BLOG-POST-LIST:END -->
 
 ---
