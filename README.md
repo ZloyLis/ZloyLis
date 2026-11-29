@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Агент за симулятором: как я дал Claude Code управлять iOS-приложением через XCUITest](https://habr.com/ru/articles/1113752/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113752)
-- [Claude встроил в себя четыре сервиса: что из ноябрьских обновлений правда закрывает рутину](https://habr.com/ru/articles/1113708/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113708)
-- [Прогноз клиентской базы, или Туда и обратно: от простых моделей до нейросетей](https://habr.com/ru/articles/1104300/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104300)
-- [Мобильная разработка за неделю #655 &lpar;23 — 29 ноября&rpar;](https://habr.com/ru/articles/1113734/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113734)
-- [Сверхарифметика](https://habr.com/ru/articles/1113576/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113576)
+- [От ультразвукового концентратора до лазерного резонатора: учёные сомневаются, расчёты интригуют. Кто готов проверить?](https://habr.com/ru/articles/1113792/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113792)
+- [Онлайн-митап по разработке интерфейсов с помощью ИИ 10 декабря](https://habr.com/ru/articles/1113808/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113808)
+- [Бан всего Google-аккаунта за ИИ-клиенты: где паника, а за что реально банят](https://habr.com/ru/articles/1113804/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113804)
+- [Видео, дату которого нельзя подделать](https://habr.com/ru/articles/1113794/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113794)
+- [[recovery mode] Зачем я навайбкодил ещё один терминал для macOS](https://habr.com/ru/articles/1113790/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113790)
 <!-- BLOG-POST-LIST:END -->
 
 ---
