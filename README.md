@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Открытый проект App Store Compliance Playbook помогает решать проблемы при заливке приложений в App Store и Google Play](https://habr.com/ru/articles/1113514/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113514)
-- [Модель уровня Qwen 27B, но быстрее в 4 раза: почему все тестируют Inkling 2 Mini](https://habr.com/ru/companies/gptunnel/articles/1113662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113662)
-- [Минус 200 долларов, ноль нарушений: разбираю, куда ходит Claude Code, и пишу для него свой шлюз](https://habr.com/ru/articles/1113634/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113634)
-- [Почтовый клиент, файловый менеджер и панель разработчика, написанные на русском языке программирования Сфера](https://habr.com/ru/articles/1113624/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113624)
-- [AI для PHP‑разработчиков. Часть 9: Model Context Protocol &lpar;MCP&rpar; или как подключить AI к существующему PHP‑приложению](https://habr.com/ru/articles/1113612/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113612)
+- [Агент за симулятором: как я дал Claude Code управлять iOS-приложением через XCUITest](https://habr.com/ru/articles/1113752/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113752)
+- [Claude встроил в себя четыре сервиса: что из ноябрьских обновлений правда закрывает рутину](https://habr.com/ru/articles/1113708/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113708)
+- [Прогноз клиентской базы, или Туда и обратно: от простых моделей до нейросетей](https://habr.com/ru/articles/1104300/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104300)
+- [Мобильная разработка за неделю #655 &lpar;23 — 29 ноября&rpar;](https://habr.com/ru/articles/1113734/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113734)
+- [Сверхарифметика](https://habr.com/ru/articles/1113576/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113576)
 <!-- BLOG-POST-LIST:END -->
 
 ---
