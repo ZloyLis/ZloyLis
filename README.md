@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Представлен проект Windows Launcher for Android — лаунчер для Android 11+ в стиле Windows](https://habr.com/ru/articles/1113722/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113722)
-- [История динамического моделирования АЭС. Часть 2. Куда исчезли программисты АСУ ТП за 20 лет до ИИ?](https://habr.com/ru/articles/1113832/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113832)
-- [От ультразвукового концентратора до лазерного резонатора: учёные сомневаются, расчёты интригуют. Кто готов проверить?](https://habr.com/ru/articles/1113792/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113792)
-- [Онлайн‑митап по разработке интерфейсов с помощью ИИ 10 декабря](https://habr.com/ru/articles/1113808/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113808)
-- [Бан всего Google‑аккаунта за ИИ‑клиенты: где паника, а за что реально банят](https://habr.com/ru/articles/1113804/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113804)
+- [Security Week 2649: борьба с предустановленным вредоносным ПО на Android-устройствах](https://habr.com/ru/companies/kaspersky/articles/1114026/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114026)
+- [JavaScript отправил сообщение, а Swift его не получил: разбираемся с Safari Web Extension на iOS](https://habr.com/ru/articles/1114106/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114106)
+- [Настраиваем visual regression через Storybook и Playwright](https://habr.com/ru/companies/cloud_ru/articles/1113978/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113978)
+- [Как развернуть навайбкоженный проект на сервере и не уронить продакшен](https://habr.com/ru/companies/timeweb/articles/1109108/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109108)
+- [Приборная панель на мотоцикл BMW ч.2](https://habr.com/ru/articles/1114070/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114070)
 <!-- BLOG-POST-LIST:END -->
 
 ---
