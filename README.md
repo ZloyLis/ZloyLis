@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [От ультразвукового концентратора до лазерного резонатора: учёные сомневаются, расчёты интригуют. Кто готов проверить?](https://habr.com/ru/articles/1113792/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113792)
-- [Онлайн-митап по разработке интерфейсов с помощью ИИ 10 декабря](https://habr.com/ru/articles/1113808/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113808)
-- [Бан всего Google-аккаунта за ИИ-клиенты: где паника, а за что реально банят](https://habr.com/ru/articles/1113804/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113804)
-- [Видео, дату которого нельзя подделать](https://habr.com/ru/articles/1113794/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113794)
-- [[recovery mode] Зачем я навайбкодил ещё один терминал для macOS](https://habr.com/ru/articles/1113790/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113790)
+- [Представлен проект Windows Launcher for Android — лаунчер для Android 11+ в стиле Windows](https://habr.com/ru/articles/1113722/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113722)
+- [История динамического моделирования АЭС. Часть 2. Куда исчезли программисты АСУ ТП за 20 лет до ИИ?](https://habr.com/ru/articles/1113832/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113832)
+- [От ультразвукового концентратора до лазерного резонатора: учёные сомневаются, расчёты интригуют. Кто готов проверить?](https://habr.com/ru/articles/1113792/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113792)
+- [Онлайн‑митап по разработке интерфейсов с помощью ИИ 10 декабря](https://habr.com/ru/articles/1113808/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113808)
+- [Бан всего Google‑аккаунта за ИИ‑клиенты: где паника, а за что реально банят](https://habr.com/ru/articles/1113804/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113804)
 <!-- BLOG-POST-LIST:END -->
 
 ---
