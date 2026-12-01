@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Security Week 2649: борьба с предустановленным вредоносным ПО на Android-устройствах](https://habr.com/ru/companies/kaspersky/articles/1114026/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114026)
-- [JavaScript отправил сообщение, а Swift его не получил: разбираемся с Safari Web Extension на iOS](https://habr.com/ru/articles/1114106/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114106)
-- [Настраиваем visual regression через Storybook и Playwright](https://habr.com/ru/companies/cloud_ru/articles/1113978/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113978)
-- [Как развернуть навайбкоженный проект на сервере и не уронить продакшен](https://habr.com/ru/companies/timeweb/articles/1109108/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109108)
-- [Приборная панель на мотоцикл BMW ч.2](https://habr.com/ru/articles/1114070/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114070)
+- [Дональд Кнут приостановил обработку новых сообщений об ошибках в своих книгах из‑за наплыва AI‑отчётов](https://habr.com/ru/articles/1114364/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114364)
+- [От табуретки до роевой агентной [операционной?] системы](https://habr.com/ru/articles/1105070/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105070)
+- [Собрал homelab-GPU-кластер с Full-Mesh-сетью 25 Гбит/с и Nextcloud на S3](https://habr.com/ru/companies/flant/articles/1112566/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112566)
+- [Вайбкодинг для самых маленьких. Часть 2: Как заставить ИИ-агента следовать правилам](https://habr.com/ru/articles/1113968/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113968)
+- [Проблема операционной устойчивости. Зачем агентам оркестратор?](https://habr.com/ru/companies/haulmont/articles/1113152/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113152)
 <!-- BLOG-POST-LIST:END -->
 
 ---
