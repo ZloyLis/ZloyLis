@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Дональд Кнут приостановил обработку новых сообщений об ошибках в своих книгах из‑за наплыва AI‑отчётов](https://habr.com/ru/articles/1114364/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114364)
-- [От табуретки до роевой агентной [операционной?] системы](https://habr.com/ru/articles/1105070/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1105070)
-- [Собрал homelab-GPU-кластер с Full-Mesh-сетью 25 Гбит/с и Nextcloud на S3](https://habr.com/ru/companies/flant/articles/1112566/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112566)
-- [Вайбкодинг для самых маленьких. Часть 2: Как заставить ИИ-агента следовать правилам](https://habr.com/ru/articles/1113968/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113968)
-- [Проблема операционной устойчивости. Зачем агентам оркестратор?](https://habr.com/ru/companies/haulmont/articles/1113152/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113152)
+- [Вечный указатель: как найти путь к значению в памяти игры, который переживёт перезапуск](https://habr.com/ru/articles/1114804/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114804)
+- [Неизменяемое хранилище для PostgreSQL: история одного table AM](https://habr.com/ru/articles/1114800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114800)
+- [Обучающая платформа damn.academy под капотом: K8s и Linux во вкладке браузера, живые схемы и селф-хостед-установка](https://habr.com/ru/companies/aenix/articles/1114790/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114790)
+- [Написал свой агентский харнесс на Swift и пользуюсь им везде](https://habr.com/ru/articles/1114784/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114784)
+- [Когда инженеры играют в инженеров](https://habr.com/ru/articles/1114602/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114602)
 <!-- BLOG-POST-LIST:END -->
 
 ---
