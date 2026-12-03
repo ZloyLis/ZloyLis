@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Вечный указатель: как найти путь к значению в памяти игры, который переживёт перезапуск](https://habr.com/ru/articles/1114804/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114804)
-- [Неизменяемое хранилище для PostgreSQL: история одного table AM](https://habr.com/ru/articles/1114800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114800)
-- [Обучающая платформа damn.academy под капотом: K8s и Linux во вкладке браузера, живые схемы и селф-хостед-установка](https://habr.com/ru/companies/aenix/articles/1114790/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114790)
-- [Написал свой агентский харнесс на Swift и пользуюсь им везде](https://habr.com/ru/articles/1114784/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114784)
-- [Когда инженеры играют в инженеров](https://habr.com/ru/articles/1114602/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114602)
+- [Инструменты для сушильщика карандашной дощечки 3-го разряда](https://habr.com/ru/articles/1115310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115310)
+- [Цвета, которые HABR ненавидит](https://habr.com/ru/articles/1115302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115302)
+- [Как я работаю с нейросетями, часть 2: дистрибутивы Kubernetes, языки программирования и управление инфораструктурой](https://habr.com/ru/companies/aenix/articles/1115298/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115298)
+- [Два KMP-приложения для Android и iOS за два дня с помощью OpenCode, GigaChat 4 и Figma](https://habr.com/ru/articles/1113826/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113826)
+- [Чистый template, сложный setup: а стало ли лучше?](https://habr.com/ru/articles/1115274/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115274)
 <!-- BLOG-POST-LIST:END -->
 
 ---
