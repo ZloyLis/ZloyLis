@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Инструменты для сушильщика карандашной дощечки 3-го разряда](https://habr.com/ru/articles/1115310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115310)
-- [Цвета, которые HABR ненавидит](https://habr.com/ru/articles/1115302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115302)
-- [Как я работаю с нейросетями, часть 2: дистрибутивы Kubernetes, языки программирования и управление инфораструктурой](https://habr.com/ru/companies/aenix/articles/1115298/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115298)
-- [Два KMP-приложения для Android и iOS за два дня с помощью OpenCode, GigaChat 4 и Figma](https://habr.com/ru/articles/1113826/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113826)
-- [Чистый template, сложный setup: а стало ли лучше?](https://habr.com/ru/articles/1115274/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115274)
+- [Antigravity работает без Google-аккаунта: в документации это есть, в комментариях об этом ни слова](https://habr.com/ru/articles/1115338/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115338)
+- [Меньше ТЗ «в стол», больше проверок: и ещё 4 принципа для наведения подобия порядка в разработке внутреннего портала](https://habr.com/ru/companies/alfa/articles/1114762/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114762)
+- [Математику ждет блестящее будущее](https://habr.com/ru/articles/1115738/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115738)
+- [Команда CocoaPods закрыла публикацию новых библиотек и версий в Trunk](https://habr.com/ru/articles/1115732/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115732)
+- [Автотест упал. Что дальше? Как TMS помогает разобраться с падениями и оценить риски релиза](https://habr.com/ru/articles/1115716/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115716)
 <!-- BLOG-POST-LIST:END -->
 
 ---
