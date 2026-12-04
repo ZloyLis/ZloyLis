@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Antigravity работает без Google-аккаунта: в документации это есть, в комментариях об этом ни слова](https://habr.com/ru/articles/1115338/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115338)
-- [Меньше ТЗ «в стол», больше проверок: и ещё 4 принципа для наведения подобия порядка в разработке внутреннего портала](https://habr.com/ru/companies/alfa/articles/1114762/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114762)
-- [Математику ждет блестящее будущее](https://habr.com/ru/articles/1115738/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115738)
-- [Команда CocoaPods закрыла публикацию новых библиотек и версий в Trunk](https://habr.com/ru/articles/1115732/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115732)
-- [Автотест упал. Что дальше? Как TMS помогает разобраться с падениями и оценить риски релиза](https://habr.com/ru/articles/1115716/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115716)
+- [Владельцам сайтов нужно обновить сертификаты до марта во избежание уведомлений безопасности в Chrome](https://habr.com/ru/articles/1115996/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115996)
+- [50 лет мему про качели. Что изменилось с появлением ИИ?](https://habr.com/ru/articles/1115734/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115734)
+- [Scala Digest. Выпуск 47](https://habr.com/ru/companies/tbank/articles/1115908/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115908)
+- [Итоги года уходящего. Восемьдесят лет научно-исследовательскому реактивному институту](https://habr.com/ru/articles/1115744/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115744)
+- [УНФ отстала на 13 релизов: как спланировать запуск маркировки и ЭТрН](https://habr.com/ru/companies/infostart/articles/1116006/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116006)
 <!-- BLOG-POST-LIST:END -->
 
 ---
