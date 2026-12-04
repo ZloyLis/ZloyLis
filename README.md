@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Владельцам сайтов нужно обновить сертификаты до марта во избежание уведомлений безопасности в Chrome](https://habr.com/ru/articles/1115996/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115996)
-- [50 лет мему про качели. Что изменилось с появлением ИИ?](https://habr.com/ru/articles/1115734/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115734)
-- [Scala Digest. Выпуск 47](https://habr.com/ru/companies/tbank/articles/1115908/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115908)
-- [Итоги года уходящего. Восемьдесят лет научно-исследовательскому реактивному институту](https://habr.com/ru/articles/1115744/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115744)
-- [УНФ отстала на 13 релизов: как спланировать запуск маркировки и ЭТрН](https://habr.com/ru/companies/infostart/articles/1116006/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116006)
+- [Проектируем двухосевую платформу на NEMA 17 и MG996R под 3D-печать: от эскиза до открытого репозитория](https://habr.com/ru/articles/1116048/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116048)
+- [[Перевод] Модель одна, результат разный: что я взял из разбора 11 агентов для программирования](https://habr.com/ru/articles/1116160/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116160)
+- [Как добавить ключ идемпотентности к созданию заказа](https://habr.com/ru/articles/1116158/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116158)
+- [Сломал резервные копии семью способами. pg_restore -l и restic check не заметили ни одного](https://habr.com/ru/articles/1116156/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116156)
+- [Вышел rex, прощай tmux &lpar;и другие&rpar;](https://habr.com/ru/articles/1116140/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116140)
 <!-- BLOG-POST-LIST:END -->
 
 ---
