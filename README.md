@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
+- [[recovery mode] Amazon задаёт тренд на отказ от ИИ-солюционизма](https://habr.com/ru/articles/1116184/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116184)
+- [MacAmp месяц спустя: плагины как в Winamp, только отдельными процессами, и пульт с телефона](https://habr.com/ru/articles/1115882/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115882)
+- [Адаптивный метод Кирхгофа: балансировка потоков на графах без перебора путей против Envoy, Hedge и ECMP](https://habr.com/ru/articles/1116178/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116178)
 - [Проектируем двухосевую платформу на NEMA 17 и MG996R под 3D-печать: от эскиза до открытого репозитория](https://habr.com/ru/articles/1116048/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116048)
 - [[Перевод] Модель одна, результат разный: что я взял из разбора 11 агентов для программирования](https://habr.com/ru/articles/1116160/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116160)
-- [Как добавить ключ идемпотентности к созданию заказа](https://habr.com/ru/articles/1116158/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116158)
-- [Сломал резервные копии семью способами. pg_restore -l и restic check не заметили ни одного](https://habr.com/ru/articles/1116156/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116156)
-- [Вышел rex, прощай tmux &lpar;и другие&rpar;](https://habr.com/ru/articles/1116140/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116140)
 <!-- BLOG-POST-LIST:END -->
 
 ---
