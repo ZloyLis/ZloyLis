@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
+- [Что ждёт инди-разработчика после публикации: Роскомнадзор с inbox.eu, накрутки, “взаимные” апвоуты и охотники за баунти](https://habr.com/ru/articles/1116412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116412)
+- [Галактическая почта: федеративный почтовый сервер в одном PHP-файле](https://habr.com/ru/articles/1116396/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116396)
+- [Дизайн‑долг дороже технического: почему компании продолжают его накапливать](https://habr.com/ru/articles/1116366/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116366)
 - [KEP-4080: из ядра Kubernetes наконец-то можно будет выкинуть контейнеры. Почему это хорошо и что с этим можно сделать](https://habr.com/ru/companies/aenix/articles/1116300/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116300)
-- [Лимиты Claude, ChatGPT и Gemini: почему «иксы» подписок считают не то и на что потратить $200](https://habr.com/ru/articles/1116290/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116290)
-- [Namaz: время молитв, Кибла и календарь хиджры на Rust и Qt 6 для Linux](https://habr.com/ru/articles/1116270/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116270)
-- [Orbivia: 18 тысяч спутников в 3D на three.js — SGP4 в Web Worker, ряд f-g в шейдере и Земля из тайлов Sentinel-2](https://habr.com/ru/articles/1116264/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116264)
-- [Каким я вижу ИИ-ассистента для саморазвития? От анализа проблем к идее &lpar;free for use&rpar;](https://habr.com/ru/articles/1116262/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116262)
+- [Лимиты Claude, ChatGPT и Gemini: почему «иксы» подписок считают не то и на что потратить $200](https://habr.com/ru/articles/1116290/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116290)
 <!-- BLOG-POST-LIST:END -->
 
 ---
