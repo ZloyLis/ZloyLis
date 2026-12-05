@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [[recovery mode] Amazon задаёт тренд на отказ от ИИ-солюционизма](https://habr.com/ru/articles/1116184/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116184)
-- [MacAmp месяц спустя: плагины как в Winamp, только отдельными процессами, и пульт с телефона](https://habr.com/ru/articles/1115882/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115882)
-- [Адаптивный метод Кирхгофа: балансировка потоков на графах без перебора путей против Envoy, Hedge и ECMP](https://habr.com/ru/articles/1116178/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116178)
-- [Проектируем двухосевую платформу на NEMA 17 и MG996R под 3D-печать: от эскиза до открытого репозитория](https://habr.com/ru/articles/1116048/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116048)
-- [[Перевод] Модель одна, результат разный: что я взял из разбора 11 агентов для программирования](https://habr.com/ru/articles/1116160/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116160)
+- [KEP-4080: из ядра Kubernetes наконец-то можно будет выкинуть контейнеры. Почему это хорошо и что с этим можно сделать](https://habr.com/ru/companies/aenix/articles/1116300/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116300)
+- [Лимиты Claude, ChatGPT и Gemini: почему «иксы» подписок считают не то и на что потратить $200](https://habr.com/ru/articles/1116290/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116290)
+- [Namaz: время молитв, Кибла и календарь хиджры на Rust и Qt 6 для Linux](https://habr.com/ru/articles/1116270/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116270)
+- [Orbivia: 18 тысяч спутников в 3D на three.js — SGP4 в Web Worker, ряд f-g в шейдере и Земля из тайлов Sentinel-2](https://habr.com/ru/articles/1116264/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116264)
+- [Каким я вижу ИИ-ассистента для саморазвития? От анализа проблем к идее &lpar;free for use&rpar;](https://habr.com/ru/articles/1116262/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116262)
 <!-- BLOG-POST-LIST:END -->
 
 ---
