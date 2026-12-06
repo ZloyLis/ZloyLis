@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
+- [Ещё один маппер для PHP: Часть 2](https://habr.com/ru/articles/1116428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116428)
+- [Samsung, зачем ты спрятал от нас LiDAR? Как я написал собственный 3D-сканер для Galaxy S25 Ultra](https://habr.com/ru/articles/1116426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116426)
+- [OpenAI и Anthropic сделали совместное заявление о новых криптографических рисках](https://habr.com/ru/articles/1116418/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116418)
 - [Что ждёт инди-разработчика после публикации: Роскомнадзор с inbox.eu, накрутки, “взаимные” апвоуты и охотники за баунти](https://habr.com/ru/articles/1116412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116412)
 - [Галактическая почта: федеративный почтовый сервер в одном PHP-файле](https://habr.com/ru/articles/1116396/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116396)
-- [Дизайн‑долг дороже технического: почему компании продолжают его накапливать](https://habr.com/ru/articles/1116366/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116366)
-- [KEP-4080: из ядра Kubernetes наконец-то можно будет выкинуть контейнеры. Почему это хорошо и что с этим можно сделать](https://habr.com/ru/companies/aenix/articles/1116300/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116300)
-- [Лимиты Claude, ChatGPT и Gemini: почему «иксы» подписок считают не то и на что потратить $200](https://habr.com/ru/articles/1116290/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116290)
 <!-- BLOG-POST-LIST:END -->
 
 ---
