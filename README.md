@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Ещё один маппер для PHP: Часть 2](https://habr.com/ru/articles/1116428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116428)
-- [Samsung, зачем ты спрятал от нас LiDAR? Как я написал собственный 3D-сканер для Galaxy S25 Ultra](https://habr.com/ru/articles/1116426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116426)
-- [OpenAI и Anthropic сделали совместное заявление о новых криптографических рисках](https://habr.com/ru/articles/1116418/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116418)
-- [Что ждёт инди-разработчика после публикации: Роскомнадзор с inbox.eu, накрутки, “взаимные” апвоуты и охотники за баунти](https://habr.com/ru/articles/1116412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116412)
-- [Галактическая почта: федеративный почтовый сервер в одном PHP-файле](https://habr.com/ru/articles/1116396/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116396)
+- [Кто из экспертов действительно умеет предсказывать будущее? Проверяем десятилетия прогнозов с помощью ИИ](https://habr.com/ru/articles/1116554/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116554)
+- [[Перевод] Почему приложение на FastAPI работает медленнее, чем вы думаете](https://habr.com/ru/companies/cloud_ru/articles/1115770/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115770)
+- [Как заставить ИИ-агента помнить архитектуру на 32 000 узлов: локальный Air-Gapped GraphRAG без облачных токенов](https://habr.com/ru/articles/1116548/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116548)
+- [Точное место на карте GTA 6: рисуем 184 картинки из тайлов на Pillow](https://habr.com/ru/articles/1116530/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116530)
+- [Можно ли продавать спецификацию, а написание кода поручить ИИ?](https://habr.com/ru/articles/1116528/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116528)
 <!-- BLOG-POST-LIST:END -->
 
 ---
