@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Кто из экспертов действительно умеет предсказывать будущее? Проверяем десятилетия прогнозов с помощью ИИ](https://habr.com/ru/articles/1116554/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116554)
-- [[Перевод] Почему приложение на FastAPI работает медленнее, чем вы думаете](https://habr.com/ru/companies/cloud_ru/articles/1115770/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115770)
-- [Как заставить ИИ-агента помнить архитектуру на 32 000 узлов: локальный Air-Gapped GraphRAG без облачных токенов](https://habr.com/ru/articles/1116548/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116548)
-- [Точное место на карте GTA 6: рисуем 184 картинки из тайлов на Pillow](https://habr.com/ru/articles/1116530/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116530)
-- [Можно ли продавать спецификацию, а написание кода поручить ИИ?](https://habr.com/ru/articles/1116528/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116528)
+- [Эквивалентность Inverse Square Root Unit и производной Pseudo-Huber Loss](https://habr.com/ru/articles/1116662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116662)
+- [[recovery mode] Ловушка автопилота для медиков: как алгоритмы в клинике могут незаметно отучить врачей и руководителей думать](https://habr.com/ru/articles/1116640/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116640)
+- [[recovery mode] Переехал локально на Qwen 4: что намерил и почему новый Сбер хочется, но нет](https://habr.com/ru/articles/1116636/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116636)
+- [Гипотеза Римана. Часть третья: бухгалтерия выигрыша и цены](https://habr.com/ru/articles/1116632/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116632)
+- [Магия prompt-инга | Заклинание #1 «МЕТА-ИНФОРМАЦИЯ»](https://habr.com/ru/articles/1116402/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116402)
 <!-- BLOG-POST-LIST:END -->
 
 ---
