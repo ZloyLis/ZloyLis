@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Мне грустно об этом говорить, но фронтенд всё](https://habr.com/ru/articles/1116666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116666)
-- [Эквивалентность Inverse Square Root Unit и производной Pseudo‑Huber Loss](https://habr.com/ru/articles/1116662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116662)
-- [[recovery mode] Переехал локально на Qwen 4: что намерил и почему новый Сбер хочется, но нет](https://habr.com/ru/articles/1116636/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116636)
-- [Гипотеза Римана. Часть третья: бухгалтерия выигрыша и цены](https://habr.com/ru/articles/1116632/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116632)
-- [Магия prompt‑инга | Заклинание #1 «МЕТА‑ИНФОРМАЦИЯ»](https://habr.com/ru/articles/1116402/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116402)
+- [RuStore – не еще одна кнопка в CI: что добавить в требования к Android-приложению](https://habr.com/ru/companies/amiga_ru/articles/1117018/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117018)
+- [Security Week 2650: драма вокруг протоколов шифрования](https://habr.com/ru/companies/kaspersky/articles/1116796/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116796)
+- [От Rosebud до 12345: разбираем кинопароли с точки зрения кибербезопасности](https://habr.com/ru/specials/1115988/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115988)
+- [Дубль и хет‑трик. О некоторых наших авторах, не остановившихся на единственной книге](https://habr.com/ru/companies/bhv_publishing/articles/1117008/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117008)
+- [В C# new больше не значит кучу — до первой лишней строчки](https://habr.com/ru/companies/otus/articles/1084912/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1084912)
 <!-- BLOG-POST-LIST:END -->
 
 ---
