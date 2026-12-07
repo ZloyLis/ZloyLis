@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Эквивалентность Inverse Square Root Unit и производной Pseudo-Huber Loss](https://habr.com/ru/articles/1116662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116662)
-- [[recovery mode] Ловушка автопилота для медиков: как алгоритмы в клинике могут незаметно отучить врачей и руководителей думать](https://habr.com/ru/articles/1116640/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116640)
+- [Мне грустно об этом говорить, но фронтенд всё](https://habr.com/ru/articles/1116666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116666)
+- [Эквивалентность Inverse Square Root Unit и производной Pseudo‑Huber Loss](https://habr.com/ru/articles/1116662/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116662)
 - [[recovery mode] Переехал локально на Qwen 4: что намерил и почему новый Сбер хочется, но нет](https://habr.com/ru/articles/1116636/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116636)
 - [Гипотеза Римана. Часть третья: бухгалтерия выигрыша и цены](https://habr.com/ru/articles/1116632/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116632)
-- [Магия prompt-инга | Заклинание #1 «МЕТА-ИНФОРМАЦИЯ»](https://habr.com/ru/articles/1116402/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116402)
+- [Магия prompt‑инга | Заклинание #1 «МЕТА‑ИНФОРМАЦИЯ»](https://habr.com/ru/articles/1116402/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116402)
 <!-- BLOG-POST-LIST:END -->
 
 ---
