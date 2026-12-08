@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [RuStore – не еще одна кнопка в CI: что добавить в требования к Android-приложению](https://habr.com/ru/companies/amiga_ru/articles/1117018/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117018)
-- [Security Week 2650: драма вокруг протоколов шифрования](https://habr.com/ru/companies/kaspersky/articles/1116796/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116796)
-- [От Rosebud до 12345: разбираем кинопароли с точки зрения кибербезопасности](https://habr.com/ru/specials/1115988/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115988)
-- [Дубль и хет‑трик. О некоторых наших авторах, не остановившихся на единственной книге](https://habr.com/ru/companies/bhv_publishing/articles/1117008/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117008)
-- [В C# new больше не значит кучу — до первой лишней строчки](https://habr.com/ru/companies/otus/articles/1084912/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1084912)
+- [Про соотношение цены ПО/железа](https://habr.com/ru/articles/1117174/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117174)
+- [Сначала сохраните баг. С чего начать разбор класса поиска на 2500 строк](https://habr.com/ru/articles/1117114/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117114)
+- [Фотографирую книги на грузинском и сразу слушаю текст офлайн: обновление SayFable](https://habr.com/ru/articles/1117164/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117164)
+- [Может ли десяток Клавдиев собрать Game Dev Story обратно](https://habr.com/ru/articles/1116166/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116166)
+- [Discriminated Unions в C# 15](https://habr.com/ru/articles/1117152/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117152)
 <!-- BLOG-POST-LIST:END -->
 
 ---
