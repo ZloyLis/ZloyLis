@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Про соотношение цены ПО/железа](https://habr.com/ru/articles/1117174/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117174)
-- [Сначала сохраните баг. С чего начать разбор класса поиска на 2500 строк](https://habr.com/ru/articles/1117114/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117114)
-- [Фотографирую книги на грузинском и сразу слушаю текст офлайн: обновление SayFable](https://habr.com/ru/articles/1117164/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117164)
-- [Может ли десяток Клавдиев собрать Game Dev Story обратно](https://habr.com/ru/articles/1116166/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116166)
-- [Discriminated Unions в C# 15](https://habr.com/ru/articles/1117152/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117152)
+- [Что изменилось в 1С для склада, производства, бухгалтерии и кассы](https://habr.com/ru/companies/infostart/articles/1117556/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117556)
+- [Свой флоу для Claude Code: спека, TDD, ревью с проверкой находок. И почему он дороже, чем хотелось](https://habr.com/ru/articles/1117546/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117546)
+- [Viwoods представила два E Ink-планшета на Android 16 — AiPaper Pro и AiPaper Go](https://habr.com/ru/companies/selectel/articles/1117386/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117386)
+- [Лендинг за 7000 рублей, куда мы идем?](https://habr.com/ru/articles/1117508/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117508)
+- [Когда базовые принципы качественного UX становятся догмой или ловушкой: куда исчезает авторский почерк дизайнера](https://habr.com/ru/articles/1117502/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117502)
 <!-- BLOG-POST-LIST:END -->
 
 ---
