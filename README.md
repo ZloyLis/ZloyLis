@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Что изменилось в 1С для склада, производства, бухгалтерии и кассы](https://habr.com/ru/companies/infostart/articles/1117556/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117556)
-- [Свой флоу для Claude Code: спека, TDD, ревью с проверкой находок. И почему он дороже, чем хотелось](https://habr.com/ru/articles/1117546/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117546)
-- [Viwoods представила два E Ink-планшета на Android 16 — AiPaper Pro и AiPaper Go](https://habr.com/ru/companies/selectel/articles/1117386/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117386)
-- [Лендинг за 7000 рублей, куда мы идем?](https://habr.com/ru/articles/1117508/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117508)
-- [Когда базовые принципы качественного UX становятся догмой или ловушкой: куда исчезает авторский почерк дизайнера](https://habr.com/ru/articles/1117502/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117502)
+- [Заметки криптоаналитика: RSA и простейшая атака на шифротексты с общим модулем](https://habr.com/ru/articles/1117708/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117708)
+- [Microsoft выпустила локальные ИИ-модели, которые могут управлять Android-смартфоном](https://habr.com/ru/articles/1117706/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117706)
+- [Промпты с точки зрения математики](https://habr.com/ru/articles/1117688/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117688)
+- [Сказ о том, как мы с агентом кластер чинили](https://habr.com/ru/articles/1117632/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117632)
+- [Загрузили документы — а ИИ всё равно ошибается. Как собрать контекст компании для пилота](https://habr.com/ru/articles/1117678/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117678)
 <!-- BLOG-POST-LIST:END -->
 
 ---
