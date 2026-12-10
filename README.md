@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Таймаут запроса в Java: кто остановит его подзадачи?](https://habr.com/ru/companies/otus/articles/1101908/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1101908)
-- [Linux Foundation создала организацию Space Grade для нужд космоса](https://habr.com/ru/articles/1117992/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117992)
-- [[recovery mode] Habr и мои инновации в видео](https://habr.com/ru/articles/1117996/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117996)
-- [Как сделать веб-приложение доступным для ИИ: от встроенного ассистента до внешних MCP-агентов](https://habr.com/ru/articles/1117990/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117990)
-- [Как мы с женой дома управленческий учет внедряли и выстроили EPM‑систему в Excel](https://habr.com/ru/articles/1117986/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117986)
+- [Представлен локальный спортивный ИИ-тренер Kinetic AI](https://habr.com/ru/articles/1118188/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118188)
+- [Вышло обновление BitTorrent-клиента Transmission 4.1.5](https://habr.com/ru/articles/1117940/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117940)
+- [[recovery mode] Программирование в тумане 2](https://habr.com/ru/articles/1118174/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118174)
+- [Лимиты Antigravity тают, а модель тупеет на глазах](https://habr.com/ru/articles/1118164/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118164)
+- [Ловец билетов в Большой театр: как я написал бота, который бронирует два места на «Щелкунчика» раньше людей](https://habr.com/ru/articles/1118134/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118134)
 <!-- BLOG-POST-LIST:END -->
 
 ---
