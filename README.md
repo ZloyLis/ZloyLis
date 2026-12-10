@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Представлен локальный спортивный ИИ-тренер Kinetic AI](https://habr.com/ru/articles/1118188/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118188)
-- [Вышло обновление BitTorrent-клиента Transmission 4.1.5](https://habr.com/ru/articles/1117940/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1117940)
-- [[recovery mode] Программирование в тумане 2](https://habr.com/ru/articles/1118174/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118174)
-- [Лимиты Antigravity тают, а модель тупеет на глазах](https://habr.com/ru/articles/1118164/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118164)
-- [Ловец билетов в Большой театр: как я написал бота, который бронирует два места на «Щелкунчика» раньше людей](https://habr.com/ru/articles/1118134/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118134)
+- [PGConf.Академия 2026 и PGConf.Nepal](https://habr.com/ru/companies/postgrespro/articles/1110760/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110760)
+- [Меньше токенов, больше пользы: как мы встроили ИИ‑агента в ревью merge request](https://habr.com/ru/articles/1118644/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118644)
+- [Генератор параметрических каркасов для ЛИРА‑САПР 2024 на чистом JS: от тупика с COM API до гибридной кодировки](https://habr.com/ru/articles/1118618/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118618)
+- [Как превратить локальную LLM из студента в инженера: Qwen4, Freehand, tmux и субагенты](https://habr.com/ru/articles/1118604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118604)
+- [Как я собрал AI-ассистента для команды на одном VDS: Go, PostgreSQL, Telegram, MCP и пачка боевых граблей](https://habr.com/ru/articles/1118570/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118570)
 <!-- BLOG-POST-LIST:END -->
 
 ---
