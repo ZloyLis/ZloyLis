@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [PGConf.Академия 2026 и PGConf.Nepal](https://habr.com/ru/companies/postgrespro/articles/1110760/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110760)
-- [Меньше токенов, больше пользы: как мы встроили ИИ‑агента в ревью merge request](https://habr.com/ru/articles/1118644/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118644)
-- [Генератор параметрических каркасов для ЛИРА‑САПР 2024 на чистом JS: от тупика с COM API до гибридной кодировки](https://habr.com/ru/articles/1118618/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118618)
-- [Как превратить локальную LLM из студента в инженера: Qwen4, Freehand, tmux и субагенты](https://habr.com/ru/articles/1118604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118604)
-- [Как я собрал AI-ассистента для команды на одном VDS: Go, PostgreSQL, Telegram, MCP и пачка боевых граблей](https://habr.com/ru/articles/1118570/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118570)
+- [[Перевод] Пул-реквесты: что в них действительно полезно](https://habr.com/ru/companies/hexlet/articles/1118952/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118952)
+- [DDisasm: из готового EXE — обратно в asm исходник ИЛИ исходники нулевого дня](https://habr.com/ru/articles/1118948/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118948)
+- [Локализация интерфейса в Kaspirin: от строк и изображений до проверки переводов](https://habr.com/ru/companies/kaspersky/articles/1111312/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111312)
+- [Хватит тестировать хранимые процедуры в продакшне](https://habr.com/ru/companies/skbkontur/articles/1112334/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112334)
+- [Как «Северсталь» построила платформу для инспекции поверхности проката](https://habr.com/ru/companies/severstal/articles/1118940/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118940)
 <!-- BLOG-POST-LIST:END -->
 
 ---
