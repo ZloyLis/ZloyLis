@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [[Перевод] Пул-реквесты: что в них действительно полезно](https://habr.com/ru/companies/hexlet/articles/1118952/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118952)
-- [DDisasm: из готового EXE — обратно в asm исходник ИЛИ исходники нулевого дня](https://habr.com/ru/articles/1118948/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118948)
-- [Локализация интерфейса в Kaspirin: от строк и изображений до проверки переводов](https://habr.com/ru/companies/kaspersky/articles/1111312/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111312)
-- [Хватит тестировать хранимые процедуры в продакшне](https://habr.com/ru/companies/skbkontur/articles/1112334/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112334)
-- [Как «Северсталь» построила платформу для инспекции поверхности проката](https://habr.com/ru/companies/severstal/articles/1118940/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118940)
+- [web-search-mcp на основе DeepSeek Search API](https://habr.com/ru/articles/1119144/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119144)
+- [Как мы для заказчика модели бизнес‑процессов нейрослопили или…](https://habr.com/ru/articles/1119140/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119140)
+- [Как я объединил память Google AntiGravity, OpenAI Codex и Claude в одну локальную базу на диске](https://habr.com/ru/articles/1119132/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119132)
+- [Мой шутер на Godot зависал навсегда — без единой ошибки в логах. Причину я нашёл по шести строкам](https://habr.com/ru/articles/1119126/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119126)
+- [Вышел GPT-6.3 Astra. Сравниваем их с Claude и Gemini по качеству и стоимости](https://habr.com/ru/articles/1119110/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119110)
 <!-- BLOG-POST-LIST:END -->
 
 ---
