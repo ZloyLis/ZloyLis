@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [web-search-mcp на основе DeepSeek Search API](https://habr.com/ru/articles/1119144/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119144)
-- [Как мы для заказчика модели бизнес‑процессов нейрослопили или…](https://habr.com/ru/articles/1119140/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119140)
-- [Как я объединил память Google AntiGravity, OpenAI Codex и Claude в одну локальную базу на диске](https://habr.com/ru/articles/1119132/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119132)
-- [Мой шутер на Godot зависал навсегда — без единой ошибки в логах. Причину я нашёл по шести строкам](https://habr.com/ru/articles/1119126/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119126)
-- [Вышел GPT-6.3 Astra. Сравниваем их с Claude и Gemini по качеству и стоимости](https://habr.com/ru/articles/1119110/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119110)
+- [Как ставить любой софт на iPhone &lpar;IPA&rpar;](https://habr.com/ru/articles/1119346/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119346)
+- [Персональные адаптивные аудиоуроки по технической книге: пайплайн на LLM-агенте и локальном CPU-only TTS](https://habr.com/ru/articles/1119336/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119336)
+- [AWG-Easy 3: как мы научили одну VPN-панель управлять несколькими серверами](https://habr.com/ru/articles/1119332/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119332)
+- [И долго мы продолжим заворачивать Xray?](https://habr.com/ru/articles/1119326/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119326)
+- [Технологическая сингулярность. День двадцать второй: как у математики забилось сердце](https://habr.com/ru/articles/1119304/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119304)
 <!-- BLOG-POST-LIST:END -->
 
 ---
