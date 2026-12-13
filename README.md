@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Как ставить любой софт на iPhone &lpar;IPA&rpar;](https://habr.com/ru/articles/1119346/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119346)
-- [Персональные адаптивные аудиоуроки по технической книге: пайплайн на LLM-агенте и локальном CPU-only TTS](https://habr.com/ru/articles/1119336/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119336)
-- [AWG-Easy 3: как мы научили одну VPN-панель управлять несколькими серверами](https://habr.com/ru/articles/1119332/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119332)
-- [И долго мы продолжим заворачивать Xray?](https://habr.com/ru/articles/1119326/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119326)
-- [Технологическая сингулярность. День двадцать второй: как у математики забилось сердце](https://habr.com/ru/articles/1119304/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119304)
+- [Почему устаревшие возможности C++ всё ещё учат?](https://habr.com/ru/articles/1119430/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119430)
+- [[Перевод] Градиентная шкала вайб-кодинга: от чисто ручного кода до фулл-вайба](https://habr.com/ru/companies/ruvds/articles/1118770/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118770)
+- [Компактные ИИ-модели на одном GPU 2026: решаем изолированные задачи на C++ с коротким контекстом](https://habr.com/ru/articles/1119360/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119360)
+- [От умножения матриц до гипотезы Римана: что OpenAI выложила 12 декабря](https://habr.com/ru/articles/1119382/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119382)
+- [Релиз открытого проекта Recordly 2.0 для записи экрана для создателей контента, разработчиков и преподавателей](https://habr.com/ru/articles/1119308/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119308)
 <!-- BLOG-POST-LIST:END -->
 
 ---
