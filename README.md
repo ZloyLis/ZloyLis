@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Заполняем недостающие названия в OpenStreetMap на 52 языках](https://habr.com/ru/articles/1119554/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119554)
-- [[Перевод] STARKs, Глава 1: Доказательства через полиномы &lpar;перевод&rpar;](https://habr.com/ru/articles/1116698/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116698)
-- [На что способна расцензуренная AI ОПГ?](https://habr.com/ru/articles/1119590/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119590)
-- [[recovery mode] Вавилон, Армагеддон и регистр zmm0: как мы впихнули Теорию Всего в AVX-512 &lpar;и чуть не спалили питание&rpar;](https://habr.com/ru/articles/1119584/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119584)
-- [Ловушка парольных ключей доступа](https://habr.com/ru/articles/1119580/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119580)
+- [Скиллы для локальных LLM: не более 100 слов на навык](https://habr.com/ru/articles/1120014/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120014)
+- [Камеральная обработка при обследовании зданий: генератор ведомости дефектов по ГОСТ 31937-2024 на чистом JS](https://habr.com/ru/articles/1120010/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120010)
+- [Всроссийский хакатон для школьников собрал 14 тыс. участников из всех регионов страны](https://habr.com/ru/articles/1119990/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119990)
+- [Как отжиг, муравьи и генетика встретились в одном городе: Задача коммивояжёра и оптимальность](https://habr.com/ru/articles/1119986/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119986)
+- [Как DeepSeek V4.1 Flash 1214 смоделировал «Луноход-1» на чистом WebGL](https://habr.com/ru/articles/1119948/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119948)
 <!-- BLOG-POST-LIST:END -->
 
 ---
