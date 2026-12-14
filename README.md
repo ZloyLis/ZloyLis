@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Почему устаревшие возможности C++ всё ещё учат?](https://habr.com/ru/articles/1119430/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119430)
-- [[Перевод] Градиентная шкала вайб-кодинга: от чисто ручного кода до фулл-вайба](https://habr.com/ru/companies/ruvds/articles/1118770/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118770)
-- [Компактные ИИ-модели на одном GPU 2026: решаем изолированные задачи на C++ с коротким контекстом](https://habr.com/ru/articles/1119360/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119360)
-- [От умножения матриц до гипотезы Римана: что OpenAI выложила 12 декабря](https://habr.com/ru/articles/1119382/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119382)
-- [Релиз открытого проекта Recordly 2.0 для записи экрана для создателей контента, разработчиков и преподавателей](https://habr.com/ru/articles/1119308/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119308)
+- [Заполняем недостающие названия в OpenStreetMap на 52 языках](https://habr.com/ru/articles/1119554/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119554)
+- [[Перевод] STARKs, Глава 1: Доказательства через полиномы &lpar;перевод&rpar;](https://habr.com/ru/articles/1116698/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116698)
+- [На что способна расцензуренная AI ОПГ?](https://habr.com/ru/articles/1119590/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119590)
+- [[recovery mode] Вавилон, Армагеддон и регистр zmm0: как мы впихнули Теорию Всего в AVX-512 &lpar;и чуть не спалили питание&rpar;](https://habr.com/ru/articles/1119584/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119584)
+- [Ловушка парольных ключей доступа](https://habr.com/ru/articles/1119580/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119580)
 <!-- BLOG-POST-LIST:END -->
 
 ---
