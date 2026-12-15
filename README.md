@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Скиллы для локальных LLM: не более 100 слов на навык](https://habr.com/ru/articles/1120014/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120014)
-- [Камеральная обработка при обследовании зданий: генератор ведомости дефектов по ГОСТ 31937-2024 на чистом JS](https://habr.com/ru/articles/1120010/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120010)
-- [Всроссийский хакатон для школьников собрал 14 тыс. участников из всех регионов страны](https://habr.com/ru/articles/1119990/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119990)
-- [Как отжиг, муравьи и генетика встретились в одном городе: Задача коммивояжёра и оптимальность](https://habr.com/ru/articles/1119986/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119986)
-- [Как DeepSeek V4.1 Flash 1214 смоделировал «Луноход-1» на чистом WebGL](https://habr.com/ru/articles/1119948/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119948)
+- [PHP в OpenIDE: тесты Pest и Behat, переходы в Inertia и схемы Symfony Workflow](https://habr.com/ru/companies/haulmont/articles/1120170/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120170)
+- [«Диск умирает», а это OOM: как читать dmesg ноды через kubectl debug node без SSH](https://habr.com/ru/articles/1120366/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120366)
+- [Вывод легаси — это организационная задача](https://habr.com/ru/companies/alfa/articles/1120222/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120222)
+- [Жизнь после Ingress NGINX: сравнительное исследование Ingress-контроллеров Kubernetes](https://habr.com/ru/companies/kaspersky/articles/1120278/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120278)
+- [CSS Wrapped 2026: anchor positioning и переходы между страницами стали Baseline. Что уже можно брать в прод](https://habr.com/ru/articles/1120364/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120364)
 <!-- BLOG-POST-LIST:END -->
 
 ---
