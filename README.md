@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [98 строк против точного решателя: сколько плит теряет ручной раскрой санузла](https://habr.com/ru/articles/1120922/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120922)
-- [Apple представила механизм App Replacement для удобного перевода пользователей на новое приложение](https://habr.com/ru/articles/1120920/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120920)
-- [Платформа разработки ПО с ИИ: почему быстрый код не означает быстрый релиз](https://habr.com/ru/companies/diasoft_company/articles/1120908/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120908)
-- [Четыре регистра, 932 записи и один отчет. Как передать ИИ контекст конфигурации 1С](https://habr.com/ru/companies/infostart/articles/1120896/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120896)
-- [GPU‑аукцион: кто получит мощности, если всем нужно всё?](https://habr.com/ru/specials/1120872/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120872)
+- [CVE-2026-145930 &lpar;Dirty Wrap&rpar;](https://habr.com/ru/articles/1121022/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121022)
+- [Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт](https://habr.com/ru/articles/1121014/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121014)
+- [Как найти компромисс при настройке сетки в DCA-стратегии](https://habr.com/ru/articles/1121012/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121012)
+- [Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера](https://habr.com/ru/companies/aenix/articles/1121008/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121008)
+- [[Перевод] Oracle24Shell. Что у меня в базе данных делает HTTP-сервер?](https://habr.com/ru/companies/spring_aio/articles/1120998/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120998)
 <!-- BLOG-POST-LIST:END -->
 
 ---
