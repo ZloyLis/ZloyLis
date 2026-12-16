@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [1С в 2026 году: новые технологии, грамотная архитектура и обновления без неприятных сюрпризов](https://habr.com/ru/companies/infostart/articles/1120642/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120642)
-- [[recovery mode] Динамический анализ Windows-приложений на Lua: пишем свой in-process раннер через version.dll](https://habr.com/ru/articles/1120640/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120640)
-- [Сколько стоит логирование в C++? Сравниваем библиотеки логирования](https://habr.com/ru/articles/1120240/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120240)
-- [С --cpus 2 llama.cpp, PyTorch и ONNX Runtime взяли по 24 потока: llama.cpp генерирует в 3,8 раза медленнее, чем на двух](https://habr.com/ru/articles/1120636/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120636)
-- [IT-ипотека с 2027 года перестанет действовать, Минцифры предложило финансирование проекта за счёт региональных бюджетов](https://habr.com/ru/articles/1120626/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120626)
+- [98 строк против точного решателя: сколько плит теряет ручной раскрой санузла](https://habr.com/ru/articles/1120922/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120922)
+- [Apple представила механизм App Replacement для удобного перевода пользователей на новое приложение](https://habr.com/ru/articles/1120920/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120920)
+- [Платформа разработки ПО с ИИ: почему быстрый код не означает быстрый релиз](https://habr.com/ru/companies/diasoft_company/articles/1120908/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120908)
+- [Четыре регистра, 932 записи и один отчет. Как передать ИИ контекст конфигурации 1С](https://habr.com/ru/companies/infostart/articles/1120896/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120896)
+- [GPU‑аукцион: кто получит мощности, если всем нужно всё?](https://habr.com/ru/specials/1120872/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120872)
 <!-- BLOG-POST-LIST:END -->
 
 ---
