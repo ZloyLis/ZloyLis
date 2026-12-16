@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [PHP в OpenIDE: тесты Pest и Behat, переходы в Inertia и схемы Symfony Workflow](https://habr.com/ru/companies/haulmont/articles/1120170/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120170)
-- [«Диск умирает», а это OOM: как читать dmesg ноды через kubectl debug node без SSH](https://habr.com/ru/articles/1120366/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120366)
-- [Вывод легаси — это организационная задача](https://habr.com/ru/companies/alfa/articles/1120222/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120222)
-- [Жизнь после Ingress NGINX: сравнительное исследование Ingress-контроллеров Kubernetes](https://habr.com/ru/companies/kaspersky/articles/1120278/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120278)
-- [CSS Wrapped 2026: anchor positioning и переходы между страницами стали Baseline. Что уже можно брать в прод](https://habr.com/ru/articles/1120364/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120364)
+- [1С в 2026 году: новые технологии, грамотная архитектура и обновления без неприятных сюрпризов](https://habr.com/ru/companies/infostart/articles/1120642/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120642)
+- [[recovery mode] Динамический анализ Windows-приложений на Lua: пишем свой in-process раннер через version.dll](https://habr.com/ru/articles/1120640/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120640)
+- [Сколько стоит логирование в C++? Сравниваем библиотеки логирования](https://habr.com/ru/articles/1120240/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120240)
+- [С --cpus 2 llama.cpp, PyTorch и ONNX Runtime взяли по 24 потока: llama.cpp генерирует в 3,8 раза медленнее, чем на двух](https://habr.com/ru/articles/1120636/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120636)
+- [IT-ипотека с 2027 года перестанет действовать, Минцифры предложило финансирование проекта за счёт региональных бюджетов](https://habr.com/ru/articles/1120626/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120626)
 <!-- BLOG-POST-LIST:END -->
 
 ---
