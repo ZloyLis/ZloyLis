@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [«Капрекар в мультиверсе: перепись аттракторов в 60 системах счисления»](https://habr.com/ru/articles/1121400/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121400)
-- [Что важно при выборе SIEM. Результаты исследования](https://habr.com/ru/specials/1120206/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120206)
-- [Два портала и одно ядро на Docker Swarm](https://habr.com/ru/articles/1121374/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121374)
-- [Как мы рефакторили CI/CD в Tarantool CDC](https://habr.com/ru/companies/vktech/articles/1121348/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121348)
-- [Что упустили 64 зелёных теста на авторизацию REST API](https://habr.com/ru/articles/1121368/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121368)
+- [Как мы пропатчили движок MuJoCo под tpu материалы](https://habr.com/ru/articles/1121594/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121594)
+- [Копилот, но не автопилот: ошибки AI-трансформации бизнеса](https://habr.com/ru/articles/1121560/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121560)
+- [WebAssembly изнутри. Часть 1: запускаем Rust в браузере с wasm-bindgen и без него](https://habr.com/ru/companies/dalee_group/articles/1118422/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118422)
+- [Итоги исследования State of Cloud Native Russia: технологии распространяются быстрее, чем растёт эффективность команд](https://habr.com/ru/companies/open-aot/articles/1121452/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121452)
+- [Исследователь раскрыл уязвимость обхода песочницы приложений iOS](https://habr.com/ru/articles/1121510/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121510)
 <!-- BLOG-POST-LIST:END -->
 
 ---
