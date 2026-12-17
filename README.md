@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Как мы пропатчили движок MuJoCo под tpu материалы](https://habr.com/ru/articles/1121594/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121594)
-- [Копилот, но не автопилот: ошибки AI-трансформации бизнеса](https://habr.com/ru/articles/1121560/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121560)
-- [WebAssembly изнутри. Часть 1: запускаем Rust в браузере с wasm-bindgen и без него](https://habr.com/ru/companies/dalee_group/articles/1118422/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118422)
-- [Итоги исследования State of Cloud Native Russia: технологии распространяются быстрее, чем растёт эффективность команд](https://habr.com/ru/companies/open-aot/articles/1121452/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121452)
-- [Исследователь раскрыл уязвимость обхода песочницы приложений iOS](https://habr.com/ru/articles/1121510/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121510)
+- [Топ вопросов на собеседовании Frontend-разработчика в 2027 году](https://habr.com/ru/articles/1121692/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121692)
+- [[recovery mode] Нужно ли нам проектировать интерфейсы под ИИ?](https://habr.com/ru/articles/1121672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121672)
+- [Тринадцать новых заказов на Бирже заказов Инфостарта](https://habr.com/ru/companies/infostart/articles/1121650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121650)
+- [Кодекс чести специалистов по информационной безопасности](https://habr.com/ru/articles/1120588/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120588)
+- [Transactional outbox в PostgreSQL: почему курсор по id пропускает события](https://habr.com/ru/articles/1121648/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121648)
 <!-- BLOG-POST-LIST:END -->
 
 ---
