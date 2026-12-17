@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
+- [Я написал мини-курс для молодых ученых и собрал личный кабинет с доступом после оплаты, и это не GetCourse](https://habr.com/ru/articles/1120764/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120764)
+- [Анти-AI ОПГ: почему нейросети обманываются и как жить в мире, где всё генерируется](https://habr.com/ru/articles/1121020/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121020)
+- [Psi: мой первый опыт вайб-кодинга](https://habr.com/ru/articles/1121026/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121026)
 - [CVE-2026-145930 &lpar;Dirty Wrap&rpar;](https://habr.com/ru/articles/1121022/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121022)
 - [Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт](https://habr.com/ru/articles/1121014/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121014)
-- [Как найти компромисс при настройке сетки в DCA-стратегии](https://habr.com/ru/articles/1121012/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121012)
-- [Kubernetes Time Machine: двенадцать лет Kubernetes в одной вкладке браузера](https://habr.com/ru/companies/aenix/articles/1121008/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121008)
-- [[Перевод] Oracle24Shell. Что у меня в базе данных делает HTTP-сервер?](https://habr.com/ru/companies/spring_aio/articles/1120998/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120998)
 <!-- BLOG-POST-LIST:END -->
 
 ---
