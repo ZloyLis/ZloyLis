@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
+- [Данные без противоречий: HL7 через три больницы](https://habr.com/ru/articles/1122254/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122254)
+- [Sound‑машина: многофункциональная модель вычислений](https://habr.com/ru/articles/1122236/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122236)
+- [Локальный инференс: sherpa‑onnx для русской речи и LiteRT‑LM против llama.cpp](https://habr.com/ru/companies/raft/articles/1122146/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122146)
 - [Удалил одну строку из патча Gemini Helium и сломал поиск. Все 64 теста прошли](https://habr.com/ru/articles/1122196/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122196)
 - [Устал выбирать кино по 40 минут и собрал рекомендатель на 36 тысяч фильмов: 5 слоев на CPU и проблема «я это уже видел»](https://habr.com/ru/articles/1122188/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122188)
-- [Открытая база на 494 кода ошибок бытовой техники, генератор 40 PDF-памяток А4 и два бота-диагноста &lpar;Telegram + MAX&rpar;](https://habr.com/ru/articles/1122168/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122168)
-- [Где брать новые слова, когда учишь язык?](https://habr.com/ru/articles/1120120/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120120)
-- [Как же всё-таки хорошо быть безработным, когда у тебя есть Codex](https://habr.com/ru/articles/1122160/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122160)
 <!-- BLOG-POST-LIST:END -->
 
 ---
