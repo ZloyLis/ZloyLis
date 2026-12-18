@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Топ вопросов на собеседовании Frontend-разработчика в 2027 году](https://habr.com/ru/articles/1121692/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121692)
-- [[recovery mode] Нужно ли нам проектировать интерфейсы под ИИ?](https://habr.com/ru/articles/1121672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121672)
-- [Тринадцать новых заказов на Бирже заказов Инфостарта](https://habr.com/ru/companies/infostart/articles/1121650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121650)
-- [Кодекс чести специалистов по информационной безопасности](https://habr.com/ru/articles/1120588/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120588)
-- [Transactional outbox в PostgreSQL: почему курсор по id пропускает события](https://habr.com/ru/articles/1121648/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121648)
+- [Магия превращения постоянного тока в переменный. Часть 1: однофазные инверторы](https://habr.com/ru/articles/1120758/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120758)
+- [Топ вопросов на собеседовании Frontend‑разработчика в 2027 году](https://habr.com/ru/articles/1121692/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121692)
+- [[recovery mode] Нужно ли нам проектировать интерфейсы под ИИ?](https://habr.com/ru/articles/1121672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121672)
+- [Тринадцать новых заказов на Бирже заказов Инфостарта](https://habr.com/ru/companies/infostart/articles/1121650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121650)
+- [Кодекс чести специалистов по информационной безопасности](https://habr.com/ru/articles/1120588/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120588)
 <!-- BLOG-POST-LIST:END -->
 
 ---
