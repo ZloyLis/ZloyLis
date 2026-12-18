@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Магия превращения постоянного тока в переменный. Часть 1: однофазные инверторы](https://habr.com/ru/articles/1120758/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120758)
-- [Топ вопросов на собеседовании Frontend‑разработчика в 2027 году](https://habr.com/ru/articles/1121692/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121692)
-- [[recovery mode] Нужно ли нам проектировать интерфейсы под ИИ?](https://habr.com/ru/articles/1121672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121672)
-- [Тринадцать новых заказов на Бирже заказов Инфостарта](https://habr.com/ru/companies/infostart/articles/1121650/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121650)
-- [Кодекс чести специалистов по информационной безопасности](https://habr.com/ru/articles/1120588/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120588)
+- [Восемь дверей в 1С: как забирать данные для аналитики и куда в этой схеме встаёт MCP](https://habr.com/ru/articles/1121772/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121772)
+- [Бесплатная интерактивная лаба по основным концепциям Kubernetes прямо в браузере: операторы и GitOps за 90 минут](https://habr.com/ru/companies/aenix/articles/1121018/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121018)
+- [Как JPEG хранит то, что вы уже удалили. Призраки цифровых фотографий](https://habr.com/ru/articles/1121670/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121670)
+- [Инструменты разработчика интеграций: перенесли разработку и проверку обработчиков DATAREON в конфигуратор 1С](https://habr.com/ru/companies/w_code/articles/1121750/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121750)
+- [Зимняя школа аналитики: митапы в декабре](https://habr.com/ru/companies/dalee_group/articles/1120176/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120176)
 <!-- BLOG-POST-LIST:END -->
 
 ---
