@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Восемь дверей в 1С: как забирать данные для аналитики и куда в этой схеме встаёт MCP](https://habr.com/ru/articles/1121772/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121772)
-- [Бесплатная интерактивная лаба по основным концепциям Kubernetes прямо в браузере: операторы и GitOps за 90 минут](https://habr.com/ru/companies/aenix/articles/1121018/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121018)
-- [Как JPEG хранит то, что вы уже удалили. Призраки цифровых фотографий](https://habr.com/ru/articles/1121670/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121670)
-- [Инструменты разработчика интеграций: перенесли разработку и проверку обработчиков DATAREON в конфигуратор 1С](https://habr.com/ru/companies/w_code/articles/1121750/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121750)
-- [Зимняя школа аналитики: митапы в декабре](https://habr.com/ru/companies/dalee_group/articles/1120176/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120176)
+- [Заменят ли нейросети программистов?](https://habr.com/ru/articles/1122102/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122102)
+- [Как я развивал свой аналог AnyDesk на C++: мультиплексор сессий, выход в RuStore](https://habr.com/ru/articles/1122098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122098)
+- [С каких пор TypeScript — это must-have, а за JavaScript надо оправдываться?](https://habr.com/ru/companies/lukit_ru/articles/1121542/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121542)
+- [День первый с Gemini Decision 2: память ИИ-агентов для 5 IDE быстрее в 1.77x, 0/40 -&amp;gt; 40/40 и отказ от реранкера](https://habr.com/ru/articles/1122090/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122090)
+- [Путь одного сообщения через WhatsApp-бота на Node.js и Cloud API](https://habr.com/ru/articles/1122078/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122078)
 <!-- BLOG-POST-LIST:END -->
 
 ---
