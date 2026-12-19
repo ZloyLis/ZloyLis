@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Отдал свой голосовой чат ИИ‑пентестеру на выходные. Он нашел 24 дыры](https://habr.com/ru/articles/1122282/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122282)
-- [Представлен открытый проект TeleDrive для использования Telegram как бесплатное облачное хранилище](https://habr.com/ru/articles/1122392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122392)
-- [Может ли мой продукт развиваться без моего участия? Как AI-агенты меняют архитектуру SaaS](https://habr.com/ru/articles/1122154/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122154)
-- [Новая база оборудования «Русская Теплоизоляционная Компания» для nanoCAD BIM ВК и nanoCAD BIM Отопление](https://habr.com/ru/companies/nanosoft/articles/1121890/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121890)
-- [Rattle от Anthropic: еще один «язык программирования для ИИ и человеков»](https://habr.com/ru/articles/1122334/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122334)
+- [Оплата DeepSeek из России с русской карты без посредников](https://habr.com/ru/articles/1122466/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122466)
+- [Маша в MAX, Петя в Telegram: как я сделал одну игру на четыре платформы](https://habr.com/ru/articles/1122448/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122448)
+- [Числовой алгоритм: нейтронная поправка к массе протона с точностью 0,000017 %. Формула, которая не просит объяснения](https://habr.com/ru/articles/1122444/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122444)
+- [Собираем свой SaaS продукт](https://habr.com/ru/articles/1122442/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122442)
+- [Почему 2 + 2 + 1 не давали пяти. Как мы теряли события между запусками планировщика в Java](https://habr.com/ru/articles/1122438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122438)
 <!-- BLOG-POST-LIST:END -->
 
 ---
