@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Оплата DeepSeek из России с русской карты без посредников](https://habr.com/ru/articles/1122466/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122466)
-- [Маша в MAX, Петя в Telegram: как я сделал одну игру на четыре платформы](https://habr.com/ru/articles/1122448/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122448)
-- [Числовой алгоритм: нейтронная поправка к массе протона с точностью 0,000017 %. Формула, которая не просит объяснения](https://habr.com/ru/articles/1122444/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122444)
-- [Собираем свой SaaS продукт](https://habr.com/ru/articles/1122442/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122442)
-- [Почему 2 + 2 + 1 не давали пяти. Как мы теряли события между запусками планировщика в Java](https://habr.com/ru/articles/1122438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122438)
+- [Cozy Movie: автомат, который выбирает кино на вечер вдвоём](https://habr.com/ru/articles/1122520/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122520)
+- [Боты, боты и еще раз боты](https://habr.com/ru/articles/1122518/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122518)
+- [WebView2 вместо Selenium и Playwright. А что, так можно было?](https://habr.com/ru/articles/1122514/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122514)
+- [RDBPulse 0.3.0 — умные устройства под контролем, группировка проверок и Microsoft SQL Server](https://habr.com/ru/articles/1122502/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122502)
+- [Хотел просто посмотреть кино, а написал свой плеер](https://habr.com/ru/articles/1122482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122482)
 <!-- BLOG-POST-LIST:END -->
 
 ---
