@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Хаос в «железной» логике](https://habr.com/ru/articles/1121482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121482)
-- [Данные без противоречий: HL7 через три больницы](https://habr.com/ru/articles/1122254/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122254)
-- [Sound‑машина: многофункциональная модель вычислений](https://habr.com/ru/articles/1122236/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122236)
-- [Локальный инференс: sherpa‑onnx для русской речи и LiteRT‑LM против llama.cpp](https://habr.com/ru/companies/raft/articles/1122146/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122146)
-- [Удалил одну строку из патча Gemini Helium и сломал поиск. Все 64 теста прошли](https://habr.com/ru/articles/1122196/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122196)
+- [Rattle от Anthropic: еще один «язык программирования для ИИ и человеков»](https://habr.com/ru/articles/1122334/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122334)
+- [Галактическая почта 3.0: авторские каналы, тайные комнаты и перехват файлов в новой версии](https://habr.com/ru/articles/1122310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122310)
+- [После обратной связи на Хабре я научил RealityLint понимать контекст команд в README](https://habr.com/ru/articles/1122130/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122130)
+- [Релиз открытого инструментария MediaInfo 26.12 для просмотра технических данных видеороликов и аудиофайлов](https://habr.com/ru/articles/1121770/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121770)
+- [Почему я построил UTFS именно так: от одинокого фотона в пустоте к нормальному распределению и галактикам](https://habr.com/ru/articles/1122292/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122292)
 <!-- BLOG-POST-LIST:END -->
 
 ---
