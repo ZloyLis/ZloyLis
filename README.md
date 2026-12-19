@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
+- [Отдал свой голосовой чат ИИ‑пентестеру на выходные. Он нашел 24 дыры](https://habr.com/ru/articles/1122282/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122282)
+- [Представлен открытый проект TeleDrive для использования Telegram как бесплатное облачное хранилище](https://habr.com/ru/articles/1122392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122392)
+- [Может ли мой продукт развиваться без моего участия? Как AI-агенты меняют архитектуру SaaS](https://habr.com/ru/articles/1122154/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122154)
+- [Новая база оборудования «Русская Теплоизоляционная Компания» для nanoCAD BIM ВК и nanoCAD BIM Отопление](https://habr.com/ru/companies/nanosoft/articles/1121890/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121890)
 - [Rattle от Anthropic: еще один «язык программирования для ИИ и человеков»](https://habr.com/ru/articles/1122334/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122334)
-- [Галактическая почта 3.0: авторские каналы, тайные комнаты и перехват файлов в новой версии](https://habr.com/ru/articles/1122310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122310)
-- [После обратной связи на Хабре я научил RealityLint понимать контекст команд в README](https://habr.com/ru/articles/1122130/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122130)
-- [Релиз открытого инструментария MediaInfo 26.12 для просмотра технических данных видеороликов и аудиофайлов](https://habr.com/ru/articles/1121770/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121770)
-- [Почему я построил UTFS именно так: от одинокого фотона в пустоте к нормальному распределению и галактикам](https://habr.com/ru/articles/1122292/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122292)
 <!-- BLOG-POST-LIST:END -->
 
 ---
