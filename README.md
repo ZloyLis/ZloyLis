@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090](https://habr.com/ru/articles/1122532/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122532)
-- [Cozy Movie: автомат, который выбирает кино на вечер вдвоём](https://habr.com/ru/articles/1122520/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122520)
-- [WebView2 вместо Selenium и Playwright. А что, так можно было?](https://habr.com/ru/articles/1122514/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122514)
-- [RDBPulse 0.3.0 — умные устройства под контролем, группировка проверок и Microsoft SQL Server](https://habr.com/ru/articles/1122502/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122502)
-- [Хотел просто посмотреть кино, а написал свой плеер](https://habr.com/ru/articles/1122482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122482)
+- [Как Т‑Банк и MAX учат пользователей отключать защиту &lpar;и при чём тут Сбер&rpar;](https://habr.com/ru/articles/1122538/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122538)
+- [Создание бесконечной новостной ленты, которая не «зависает», как в Reddit](https://habr.com/ru/articles/1122560/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122560)
+- [OpenAI решили еще одну задачу тысячелетия: гипотеза Бёрча — Свиннертона-Дайера](https://habr.com/ru/companies/bothub/articles/1122566/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122566)
+- [Убрал из топа новинок GitHub проекты с ИИ-тегами. Ответ на главный вопрос — 42%](https://habr.com/ru/articles/1122516/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122516)
+- [UUIDv4, UUIDv7 и bigint в PostgreSQL: сравниваем индекс и WAL](https://habr.com/ru/articles/1122352/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122352)
 <!-- BLOG-POST-LIST:END -->
 
 ---
