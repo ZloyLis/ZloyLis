@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Как Т‑Банк и MAX учат пользователей отключать защиту &lpar;и при чём тут Сбер&rpar;](https://habr.com/ru/articles/1122538/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122538)
-- [Создание бесконечной новостной ленты, которая не «зависает», как в Reddit](https://habr.com/ru/articles/1122560/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122560)
-- [OpenAI решили еще одну задачу тысячелетия: гипотеза Бёрча — Свиннертона-Дайера](https://habr.com/ru/companies/bothub/articles/1122566/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122566)
-- [Убрал из топа новинок GitHub проекты с ИИ-тегами. Ответ на главный вопрос — 42%](https://habr.com/ru/articles/1122516/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122516)
-- [UUIDv4, UUIDv7 и bigint в PostgreSQL: сравниваем индекс и WAL](https://habr.com/ru/articles/1122352/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122352)
+- [Один GoRouter на два клиента. Как мы разделили навигацию во Flutter](https://habr.com/ru/articles/1122658/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122658)
+- [Открытые API в банкинге старше, чем вы думаете: полвека истории от олдскульных терминалов до интеграции с Госуслугами](https://habr.com/ru/companies/mkb/articles/1122648/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122648)
+- [UMNI UNI TOOL: от анонса до приложения с дашбордом, планировщиком, автоматизациями и доверенными устройствами](https://habr.com/ru/articles/1122644/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122644)
+- [Мобильная разработка за неделю #658 &lpar;14 — 20 декабря&rpar;](https://habr.com/ru/articles/1122622/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122622)
+- [Как не объяснять ИИ-агенту задачу заново](https://habr.com/ru/articles/1122616/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122616)
 <!-- BLOG-POST-LIST:END -->
 
 ---
