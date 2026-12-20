@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Один GoRouter на два клиента. Как мы разделили навигацию во Flutter](https://habr.com/ru/articles/1122658/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122658)
-- [Открытые API в банкинге старше, чем вы думаете: полвека истории от олдскульных терминалов до интеграции с Госуслугами](https://habr.com/ru/companies/mkb/articles/1122648/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122648)
-- [UMNI UNI TOOL: от анонса до приложения с дашбордом, планировщиком, автоматизациями и доверенными устройствами](https://habr.com/ru/articles/1122644/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122644)
-- [Мобильная разработка за неделю #658 &lpar;14 — 20 декабря&rpar;](https://habr.com/ru/articles/1122622/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122622)
-- [Как не объяснять ИИ-агенту задачу заново](https://habr.com/ru/articles/1122616/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122616)
+- [Пять багов в функции, которая переводит ошибки нейросетей на человеческий](https://habr.com/ru/articles/1122712/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122712)
+- [STM32 + ESP32 + AI. Как я изобретал имитатор автомобильного ЭБУ со встроенным модулем диагностики на базе ИИ](https://habr.com/ru/articles/1122718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122718)
+- [Сбербанк не контролирует деньги клиентов](https://habr.com/ru/articles/1122710/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122710)
+- [Когда автоматическое восстановление усугубляет отказ](https://habr.com/ru/articles/1120216/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120216)
+- [[recovery mode] Веб-фреймворк и AI-харнесс на C++26](https://habr.com/ru/articles/1122666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122666)
 <!-- BLOG-POST-LIST:END -->
 
 ---
