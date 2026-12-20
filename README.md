@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
+- [Невозможная симметрия: как собрать идеальный русский квадрат SATOR &lpar;5×5&rpar; с TTR = 100% и без единого выдуманного слова](https://habr.com/ru/articles/1122772/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122772)
+- [От 1,28 квинтиллиона комбинаций к абсолютному нулю повторов: как я написал поэму из 1 198 слов и побил мировой рекорд](https://habr.com/ru/articles/1122762/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122762)
 - [Пять багов в функции, которая переводит ошибки нейросетей на человеческий](https://habr.com/ru/articles/1122712/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122712)
 - [STM32 + ESP32 + AI. Как я изобретал имитатор автомобильного ЭБУ со встроенным модулем диагностики на базе ИИ](https://habr.com/ru/articles/1122718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122718)
-- [Сбербанк не контролирует деньги клиентов](https://habr.com/ru/articles/1122710/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122710)
 - [Когда автоматическое восстановление усугубляет отказ](https://habr.com/ru/articles/1120216/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120216)
-- [[recovery mode] Веб-фреймворк и AI-харнесс на C++26](https://habr.com/ru/articles/1122666/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122666)
 <!-- BLOG-POST-LIST:END -->
 
 ---
