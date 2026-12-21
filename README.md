@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Невозможная симметрия: как собрать идеальный русский квадрат SATOR &lpar;5×5&rpar; с TTR = 100% и без единого выдуманного слова](https://habr.com/ru/articles/1122772/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122772)
-- [От 1,28 квинтиллиона комбинаций к абсолютному нулю повторов: как я написал поэму из 1 198 слов и побил мировой рекорд](https://habr.com/ru/articles/1122762/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122762)
-- [Пять багов в функции, которая переводит ошибки нейросетей на человеческий](https://habr.com/ru/articles/1122712/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122712)
-- [STM32 + ESP32 + AI. Как я изобретал имитатор автомобильного ЭБУ со встроенным модулем диагностики на базе ИИ](https://habr.com/ru/articles/1122718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122718)
-- [Когда автоматическое восстановление усугубляет отказ](https://habr.com/ru/articles/1120216/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120216)
+- [Prosoft REGUL: что внутри прошивки отечественного ПЛК](https://habr.com/ru/articles/1122302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122302)
+- [Представлен проект «There’s a ust alternative for that» — каталог аналогов приложений на Rust](https://habr.com/ru/articles/1122686/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122686)
+- [Как экономить токены в Codex с помощью AGENTS.md и ripgrep &lpar;−12,4% кредитов на одной задаче&rpar;](https://habr.com/ru/articles/1122800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122800)
+- [Релиз языка программирования Mojo 1.3](https://habr.com/ru/articles/1122672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122672)
+- [Psi &lpar;Ψ&rpar; — язык конфигурации](https://habr.com/ru/articles/1122806/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122806)
 <!-- BLOG-POST-LIST:END -->
 
 ---
