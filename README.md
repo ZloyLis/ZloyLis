@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Prosoft REGUL: что внутри прошивки отечественного ПЛК](https://habr.com/ru/articles/1122302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122302)
-- [Представлен проект «There’s a ust alternative for that» — каталог аналогов приложений на Rust](https://habr.com/ru/articles/1122686/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122686)
-- [Как экономить токены в Codex с помощью AGENTS.md и ripgrep &lpar;−12,4% кредитов на одной задаче&rpar;](https://habr.com/ru/articles/1122800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122800)
-- [Релиз языка программирования Mojo 1.3](https://habr.com/ru/articles/1122672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122672)
-- [Psi &lpar;Ψ&rpar; — язык конфигурации](https://habr.com/ru/articles/1122806/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122806)
+- [Один флаг `is_public` на $31,337: разбор утечки заголовков чатов Gemini и чеклист изоляции SSE/WebSocket-стримов](https://habr.com/ru/articles/1123064/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123064)
+- [Как измеряют шум в квартире — и что дал Debian на разбитом Galaxy S9+](https://habr.com/ru/articles/1123048/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123048)
+- [Не ускорять старую организацию, а построить новую: опыт AI-native трансформации бизнес-юнита](https://habr.com/ru/companies/raiffeisenbank/articles/1121234/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121234)
+- [Бесплатный дебаг на проде без деплоя](https://habr.com/ru/companies/cian/articles/1123028/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123028)
+- [ИИ уже смотрит на нас как на муравьёв? Проверим, насколько близок сверхразум?](https://habr.com/ru/articles/1123046/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123046)
 <!-- BLOG-POST-LIST:END -->
 
 ---
