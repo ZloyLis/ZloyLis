@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Один флаг `is_public` на $31,337: разбор утечки заголовков чатов Gemini и чеклист изоляции SSE/WebSocket-стримов](https://habr.com/ru/articles/1123064/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123064)
-- [Как измеряют шум в квартире — и что дал Debian на разбитом Galaxy S9+](https://habr.com/ru/articles/1123048/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123048)
-- [Не ускорять старую организацию, а построить новую: опыт AI-native трансформации бизнес-юнита](https://habr.com/ru/companies/raiffeisenbank/articles/1121234/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121234)
-- [Бесплатный дебаг на проде без деплоя](https://habr.com/ru/companies/cian/articles/1123028/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123028)
-- [ИИ уже смотрит на нас как на муравьёв? Проверим, насколько близок сверхразум?](https://habr.com/ru/articles/1123046/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123046)
+- [Проекты постановлений Правительства РФ о больших фундаментальных моделях искусственного интеллекта](https://habr.com/ru/articles/1123310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123310)
+- [[recovery mode] Главный баг науки: мир застрял в бинарной системе {0,1} а что будет, если вернуть, троичную логику -, 0, + в физику и ИИ](https://habr.com/ru/articles/1123306/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123306)
+- [Графический 253x63 VFD дисплей за 500 рублей](https://habr.com/ru/articles/1123302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123302)
+- [Anthropic выпустили Opus 5.6 и Sonnet 5.6](https://habr.com/ru/articles/1123294/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123294)
+- [[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?](https://habr.com/ru/companies/otus/articles/1121466/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121466)
 <!-- BLOG-POST-LIST:END -->
 
 ---
