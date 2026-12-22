@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [JAMPARY: самая быстрая библиотека с арифметикой произвольной точности в JS/WebGPU](https://habr.com/ru/articles/1123800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123800)
-- [Одно обновление в App Store, Google Play и RuStore через API: что умеет каждый стор](https://habr.com/ru/articles/1123786/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123786)
-- [Как запустить программу для чужого процессора: ARM внутри ESP32 и 568 приложений Flipper Zero](https://habr.com/ru/articles/1123778/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123778)
-- [Приключение на 20 минут: как мы разрабатывали Ленту активности Друзей на карте](https://habr.com/ru/companies/2gis/articles/1123112/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123112)
-- [502 — это не отказ](https://habr.com/ru/articles/1123742/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123742)
+- [«Там одну цифру поменять». Как мы чинили свою CMS на сайте архитектурного бюро](https://habr.com/ru/articles/1123870/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123870)
+- [Если агент может ошибиться, он ошибётся: математика законов Мерфи для агентной разработки](https://habr.com/ru/articles/1123858/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123858)
+- [Ошибка 11 на Хабре. Почему две кнопки «Поделиться» мешают друг другу](https://habr.com/ru/articles/1123840/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123840)
+- [Кнопка нажалась, а отчёт не появился в Java‑автотесте](https://habr.com/ru/companies/otus/articles/1114356/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114356)
+- [Начинаю переводить серверы на Rust: чем заменить Kafka, BuildKit и другой тяжёлый софт](https://habr.com/ru/articles/1123832/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123832)
 <!-- BLOG-POST-LIST:END -->
 
 ---
