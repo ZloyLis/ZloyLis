@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Проекты постановлений Правительства РФ о больших фундаментальных моделях искусственного интеллекта](https://habr.com/ru/articles/1123310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123310)
-- [[recovery mode] Главный баг науки: мир застрял в бинарной системе {0,1} а что будет, если вернуть, троичную логику -, 0, + в физику и ИИ](https://habr.com/ru/articles/1123306/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123306)
-- [Графический 253x63 VFD дисплей за 500 рублей](https://habr.com/ru/articles/1123302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123302)
-- [Anthropic выпустили Opus 5.6 и Sonnet 5.6](https://habr.com/ru/articles/1123294/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123294)
-- [[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?](https://habr.com/ru/companies/otus/articles/1121466/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121466)
+- [Релиз KillerPDF 2.0.0 — редактора PDF с открытым исходным кодом для Windows 10/11, а теперь и для Linux и Android](https://habr.com/ru/articles/1122970/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122970)
+- [HeimdallOS v1.15.0-heimdall.3: перезагрузка с ограничением по времени и VEX в каждом релизе](https://habr.com/ru/articles/1123334/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123334)
+- [Проекты постановлений Правительства РФ о больших фундаментальных моделях искусственного интеллекта](https://habr.com/ru/articles/1123310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123310)
+- [[recovery mode] Главный баг науки: мир застрял в бинарной системе {0,1} а что будет, если вернуть, троичную логику ‑, 0, + в физику и ИИ](https://habr.com/ru/articles/1123306/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123306)
+- [Графический 253×63 VFD дисплей за 500 рублей](https://habr.com/ru/articles/1123302/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123302)
 <!-- BLOG-POST-LIST:END -->
 
 ---
