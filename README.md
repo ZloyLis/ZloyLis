@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Как я сделал ферму внутри Telegram-чата и зачем ей понадобился сайт](https://habr.com/ru/articles/1123544/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123544)
-- [Физика в 2026: итоги года](https://habr.com/ru/articles/1123540/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123540)
-- [Claude Opus 5.6 и Sonnet 5.6 в работе с интерфейсами, кодом и не только](https://habr.com/ru/articles/1123458/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123458)
-- [Как MAX идентифицирует ваше устройство ещё до авторизации](https://habr.com/ru/articles/1123522/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123522)
-- [Почему Flutter в Playwright видит Linux вместо iPhone](https://habr.com/ru/companies/otus/articles/1119638/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119638)
+- [JAMPARY: самая быстрая библиотека с арифметикой произвольной точности в JS/WebGPU](https://habr.com/ru/articles/1123800/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123800)
+- [Одно обновление в App Store, Google Play и RuStore через API: что умеет каждый стор](https://habr.com/ru/articles/1123786/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123786)
+- [Как запустить программу для чужого процессора: ARM внутри ESP32 и 568 приложений Flipper Zero](https://habr.com/ru/articles/1123778/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123778)
+- [Приключение на 20 минут: как мы разрабатывали Ленту активности Друзей на карте](https://habr.com/ru/companies/2gis/articles/1123112/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123112)
+- [502 — это не отказ](https://habr.com/ru/articles/1123742/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123742)
 <!-- BLOG-POST-LIST:END -->
 
 ---
