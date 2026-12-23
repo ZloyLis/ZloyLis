@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Signiff — приложение для просмотра изменений в коде, но только сделанными агентами](https://habr.com/ru/articles/1123902/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123902)
-- [axe не нашёл плохого контраста, потому что не смотрел: как overflow: hidden ослепляет проверку](https://habr.com/ru/articles/1123814/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123814)
-- [Сколько запросов теряет сервер на Node.js при остановке: восемь пакетов и server.close&lpar;&rpar; под нагрузкой](https://habr.com/ru/articles/1123908/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123908)
-- [Вышло обновление свободного проекта для создания музыкальных миксов Mixxx 2.6.0](https://habr.com/ru/articles/1123412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123412)
-- [Как упаковка подарка довела меня до рынка труда](https://habr.com/ru/articles/1123894/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123894)
+- [Как вернуть на iPhone подсанкционные приложения, которых больше нет в App Store](https://habr.com/ru/articles/1122844/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122844)
+- [Пять моделей на двух GPU, или когда LLM пора переносить из виртуальной машины в Kubernetes](https://habr.com/ru/companies/vktech/articles/1121810/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121810)
+- [Edge-хостинг: как приблизить сервер к пользователю и ускорить сайт без переезда в США](https://habr.com/ru/companies/hostes/articles/1124162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124162)
+- [Взлом на GitHub отправился на Луну](https://habr.com/ru/articles/1124150/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124150)
+- [Яндекс не так хорош, как себя презентует](https://habr.com/ru/articles/1124108/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124108)
 <!-- BLOG-POST-LIST:END -->
 
 ---
