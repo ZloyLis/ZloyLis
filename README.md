@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [«Там одну цифру поменять». Как мы чинили свою CMS на сайте архитектурного бюро](https://habr.com/ru/articles/1123870/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123870)
-- [Если агент может ошибиться, он ошибётся: математика законов Мерфи для агентной разработки](https://habr.com/ru/articles/1123858/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123858)
-- [Ошибка 11 на Хабре. Почему две кнопки «Поделиться» мешают друг другу](https://habr.com/ru/articles/1123840/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123840)
-- [Кнопка нажалась, а отчёт не появился в Java‑автотесте](https://habr.com/ru/companies/otus/articles/1114356/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1114356)
-- [Начинаю переводить серверы на Rust: чем заменить Kafka, BuildKit и другой тяжёлый софт](https://habr.com/ru/articles/1123832/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123832)
+- [Signiff — приложение для просмотра изменений в коде, но только сделанными агентами](https://habr.com/ru/articles/1123902/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123902)
+- [axe не нашёл плохого контраста, потому что не смотрел: как overflow: hidden ослепляет проверку](https://habr.com/ru/articles/1123814/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123814)
+- [Сколько запросов теряет сервер на Node.js при остановке: восемь пакетов и server.close&lpar;&rpar; под нагрузкой](https://habr.com/ru/articles/1123908/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123908)
+- [Вышло обновление свободного проекта для создания музыкальных миксов Mixxx 2.6.0](https://habr.com/ru/articles/1123412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123412)
+- [Как упаковка подарка довела меня до рынка труда](https://habr.com/ru/articles/1123894/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123894)
 <!-- BLOG-POST-LIST:END -->
 
 ---
