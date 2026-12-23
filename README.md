@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Плеер, который слушает: on‑device ML в музыкальном приложении](https://habr.com/ru/articles/1124384/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124384)
-- [Зарубежный трафик могут ограничить. Ваш сайт к этому готов?](https://habr.com/ru/articles/1124380/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124380)
-- [Для тех, кто любит все документировать ради ИИ агента](https://habr.com/ru/articles/1124378/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124378)
-- [Топ-10 ошибок, найденных в C# проектах за 2026 год](https://habr.com/ru/companies/pvs-studio/articles/1124364/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124364)
-- [Сделал приложение для часов Garmin ️](https://habr.com/ru/articles/1124362/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124362)
+- [Эволюция в браузере: как я написал генетический алгоритм, который рисует картины из 150 треугольников в одном HTML‑файле](https://habr.com/ru/articles/1124454/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124454)
+- [Бэкпорт DOSBox 0.50 на Windows NT 3.1 c помощью deepseek в начале года](https://habr.com/ru/articles/1124446/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124446)
+- [Взлом рецептов через индекс Жаккара: как я собрал в одном HTML‑файле граф для поиска идеальных пар продуктов](https://habr.com/ru/articles/1124450/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124450)
+- [Обновляем облачную инфраструктуру и все приложения одной командой: практическое руководство по апдейту Cozystack](https://habr.com/ru/companies/aenix/articles/1124438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124438)
+- [Рисуем текстом на спектрограмме и прячем AES-256 в звуковой волне на чистом JavaScript](https://habr.com/ru/articles/1124418/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124418)
 <!-- BLOG-POST-LIST:END -->
 
 ---
