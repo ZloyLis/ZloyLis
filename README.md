@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Как вернуть на iPhone подсанкционные приложения, которых больше нет в App Store](https://habr.com/ru/articles/1122844/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122844)
-- [Пять моделей на двух GPU, или когда LLM пора переносить из виртуальной машины в Kubernetes](https://habr.com/ru/companies/vktech/articles/1121810/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121810)
-- [Edge-хостинг: как приблизить сервер к пользователю и ускорить сайт без переезда в США](https://habr.com/ru/companies/hostes/articles/1124162/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124162)
-- [Взлом на GitHub отправился на Луну](https://habr.com/ru/articles/1124150/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124150)
-- [Яндекс не так хорош, как себя презентует](https://habr.com/ru/articles/1124108/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124108)
+- [Плеер, который слушает: on‑device ML в музыкальном приложении](https://habr.com/ru/articles/1124384/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124384)
+- [Зарубежный трафик могут ограничить. Ваш сайт к этому готов?](https://habr.com/ru/articles/1124380/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124380)
+- [Для тех, кто любит все документировать ради ИИ агента](https://habr.com/ru/articles/1124378/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124378)
+- [Топ-10 ошибок, найденных в C# проектах за 2026 год](https://habr.com/ru/companies/pvs-studio/articles/1124364/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124364)
+- [Сделал приложение для часов Garmin ️](https://habr.com/ru/articles/1124362/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124362)
 <!-- BLOG-POST-LIST:END -->
 
 ---
