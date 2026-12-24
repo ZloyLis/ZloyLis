@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
+- [Обещали, что станет легче: итоги 2026 года в разработке с ИИ](https://habr.com/ru/articles/1123312/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123312)
+- [Конспекты по программированию: как вести так, чтобы не забывать](https://habr.com/ru/articles/1124476/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124476)
+- [Почему два воркера в PostgreSQL получают одну задачу через UPDATE RETURNING](https://habr.com/ru/articles/1123192/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123192)
+- [Как мы перенесли 3D-сегментацию нижнечелюстного канала на iPhone без ML-команды](https://habr.com/ru/companies/simbirsoft/articles/1123896/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123896)
 - [Эволюция в браузере: как я написал генетический алгоритм, который рисует картины из 150 треугольников в одном HTML‑файле](https://habr.com/ru/articles/1124454/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124454)
-- [Бэкпорт DOSBox 0.50 на Windows NT 3.1 c помощью deepseek в начале года](https://habr.com/ru/articles/1124446/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124446)
-- [Взлом рецептов через индекс Жаккара: как я собрал в одном HTML‑файле граф для поиска идеальных пар продуктов](https://habr.com/ru/articles/1124450/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124450)
-- [Обновляем облачную инфраструктуру и все приложения одной командой: практическое руководство по апдейту Cozystack](https://habr.com/ru/companies/aenix/articles/1124438/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124438)
-- [Рисуем текстом на спектрограмме и прячем AES-256 в звуковой волне на чистом JavaScript](https://habr.com/ru/articles/1124418/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124418)
 <!-- BLOG-POST-LIST:END -->
 
 ---
