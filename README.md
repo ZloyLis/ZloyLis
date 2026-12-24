@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Как мы научили ИИ исправлять собственные ошибки: опыт мобильной разработки](https://habr.com/ru/companies/flowwow/articles/1124770/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124770)
-- [Когда начинается 1 января? Почему 00:00 для всех ПВЗ наступает в разное время](https://habr.com/ru/companies/ozontech/articles/1123744/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123744)
-- [Хойстинг без магии: как устроены стадии исполнения кода в ECMAScript. Часть 1](https://habr.com/ru/articles/1124756/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124756)
-- [Что творится с Chat GPT с 18 декабря 2026?](https://habr.com/ru/articles/1124754/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124754)
-- [Монолит или микросервисы? Как перестать спорить и нарезать модули](https://habr.com/ru/companies/T1Holding/articles/1124750/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124750)
+- [Когда startTransition снижает INP в React, а когда пора уменьшить DOM](https://habr.com/ru/articles/1124560/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124560)
+- [[Перевод] ИИ ускорил разработку, но обострил её главную проблему](https://habr.com/ru/companies/otus/articles/1124514/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124514)
+- [Как информационная служба Хабра провела 2026 год](https://habr.com/ru/articles/1112940/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112940)
+- [Разработчики представили смартфон Violet Phone, приложения для которого надо навайбкодить самостоятельно](https://habr.com/ru/articles/1124860/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124860)
+- [«Сдала!!!» Как устроена память моего ИИ‑ассистента](https://habr.com/ru/articles/1124856/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124856)
 <!-- BLOG-POST-LIST:END -->
 
 ---
