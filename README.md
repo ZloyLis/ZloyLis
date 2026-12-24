@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Обещали, что станет легче: итоги 2026 года в разработке с ИИ](https://habr.com/ru/articles/1123312/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123312)
-- [Конспекты по программированию: как вести так, чтобы не забывать](https://habr.com/ru/articles/1124476/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124476)
-- [Почему два воркера в PostgreSQL получают одну задачу через UPDATE RETURNING](https://habr.com/ru/articles/1123192/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123192)
-- [Как мы перенесли 3D-сегментацию нижнечелюстного канала на iPhone без ML-команды](https://habr.com/ru/companies/simbirsoft/articles/1123896/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123896)
-- [Эволюция в браузере: как я написал генетический алгоритм, который рисует картины из 150 треугольников в одном HTML‑файле](https://habr.com/ru/articles/1124454/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124454)
+- [Как мы научили ИИ исправлять собственные ошибки: опыт мобильной разработки](https://habr.com/ru/companies/flowwow/articles/1124770/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124770)
+- [Когда начинается 1 января? Почему 00:00 для всех ПВЗ наступает в разное время](https://habr.com/ru/companies/ozontech/articles/1123744/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123744)
+- [Хойстинг без магии: как устроены стадии исполнения кода в ECMAScript. Часть 1](https://habr.com/ru/articles/1124756/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124756)
+- [Что творится с Chat GPT с 18 декабря 2026?](https://habr.com/ru/articles/1124754/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124754)
+- [Монолит или микросервисы? Как перестать спорить и нарезать модули](https://habr.com/ru/companies/T1Holding/articles/1124750/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124750)
 <!-- BLOG-POST-LIST:END -->
 
 ---
