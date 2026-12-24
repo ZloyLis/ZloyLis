@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
+- [Глобальное решение покоординатно монотонных систем нелинейных уравнений](https://habr.com/ru/articles/1124924/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124924)
+- [Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня](https://habr.com/ru/articles/1124902/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124902)
+- [Нам предлагают токены Claude со скидкой 90%. На чём зарабатывают китайские фермы?](https://habr.com/ru/companies/gptunnel/articles/1124896/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124896)
 - [Когда startTransition снижает INP в React, а когда пора уменьшить DOM](https://habr.com/ru/articles/1124560/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124560)
-- [[Перевод] ИИ ускорил разработку, но обострил её главную проблему](https://habr.com/ru/companies/otus/articles/1124514/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124514)
-- [Как информационная служба Хабра провела 2026 год](https://habr.com/ru/articles/1112940/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1112940)
-- [Разработчики представили смартфон Violet Phone, приложения для которого надо навайбкодить самостоятельно](https://habr.com/ru/articles/1124860/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124860)
-- [«Сдала!!!» Как устроена память моего ИИ‑ассистента](https://habr.com/ru/articles/1124856/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124856)
+- [[Перевод] ИИ ускорил разработку, но обострил её главную проблему](https://habr.com/ru/companies/otus/articles/1124514/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124514)
 <!-- BLOG-POST-LIST:END -->
 
 ---
