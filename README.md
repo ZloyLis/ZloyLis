@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [У меня-то звонки работали. Потом тестировщик отключил Wi-Fi](https://habr.com/ru/articles/1125140/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125140)
-- [Почему бы просто не нажать RESET? Разбираем гипотезу Черни без греческих букв и магии](https://habr.com/ru/articles/1123950/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123950)
-- [Новогодний розыгрыш для пользователей 1С и Postgres Pro](https://habr.com/ru/companies/infostart/articles/1125098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125098)
-- [Видео загрузилось, а пользователь увидел ошибку: как мы искали причину в своём приложении](https://habr.com/ru/articles/1125084/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125084)
-- [Я только посмотреть: как в Argo CD права на чтение превращаются в уязвимость](https://habr.com/ru/articles/1125044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125044)
+- [Один лишний байт. Откуда Lean 4 берёт гипотезу индукции?](https://habr.com/ru/articles/1125320/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125320)
+- [Не доверяй одному вызову LLM: кворум vision-моделей и автопроверка в ReAct-пайплайн](https://habr.com/ru/articles/1125298/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125298)
+- [[52.2026] Обзор новых правил безопасности в пакетных индексах и менеджерах](https://habr.com/ru/companies/codescoring/articles/1125314/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125314)
+- [Сравнительный анализ кроссплатформенных MQTT-библиотек и разработка собственного решения с поддержкой ОС Аврора](https://habr.com/ru/articles/1125310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125310)
+- [Как date-fns попала в ФНС: собираю каталог MCP-серверов для российских сервисов](https://habr.com/ru/articles/1125306/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125306)
 <!-- BLOG-POST-LIST:END -->
 
 ---
