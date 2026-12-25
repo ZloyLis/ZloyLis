@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Один лишний байт. Откуда Lean 4 берёт гипотезу индукции?](https://habr.com/ru/articles/1125320/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125320)
-- [Не доверяй одному вызову LLM: кворум vision-моделей и автопроверка в ReAct-пайплайн](https://habr.com/ru/articles/1125298/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125298)
-- [[52.2026] Обзор новых правил безопасности в пакетных индексах и менеджерах](https://habr.com/ru/companies/codescoring/articles/1125314/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125314)
-- [Сравнительный анализ кроссплатформенных MQTT-библиотек и разработка собственного решения с поддержкой ОС Аврора](https://habr.com/ru/articles/1125310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125310)
-- [Как date-fns попала в ФНС: собираю каталог MCP-серверов для российских сервисов](https://habr.com/ru/articles/1125306/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125306)
+- [Как поженить managed K8s и дешевые ноды хостеров, и получить мультиоблачный GPU failover в подарок](https://habr.com/ru/articles/1125372/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125372)
+- [[recovery mode] Алеметрия. От исследования интерпретаций ИИ к контролю обоснованности выводов](https://habr.com/ru/articles/1125356/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125356)
+- [Один лишний байт. Откуда Lean 4 берёт гипотезу индукции?](https://habr.com/ru/articles/1125320/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125320)
+- [[52.2026] Обзор новых правил безопасности в пакетных индексах и менеджерах](https://habr.com/ru/companies/codescoring/articles/1125314/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125314)
+- [Сравнительный анализ кроссплатформенных MQTT‑библиотек и разработка собственного решения с поддержкой ОС Аврора](https://habr.com/ru/articles/1125310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125310)
 <!-- BLOG-POST-LIST:END -->
 
 ---
