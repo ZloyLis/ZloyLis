@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Как плоская карта на Flutter стала объёмной, а машинка на ней иногда превращается в истребитель](https://habr.com/ru/articles/1124926/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124926)
-- [Глобальное решение покоординатно монотонных систем нелинейных уравнений](https://habr.com/ru/articles/1124924/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124924)
-- [Пинг 48 часов, 69 КБ памяти и 23 ватта: как инженеры чинят зонды «Вояджер» на расстоянии светового дня](https://habr.com/ru/articles/1124902/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124902)
-- [Нам предлагают токены Claude со скидкой 90%. На чём зарабатывают китайские фермы?](https://habr.com/ru/companies/gptunnel/articles/1124896/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124896)
-- [Когда startTransition снижает INP в React, а когда пора уменьшить DOM](https://habr.com/ru/articles/1124560/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124560)
+- [У меня-то звонки работали. Потом тестировщик отключил Wi-Fi](https://habr.com/ru/articles/1125140/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125140)
+- [Почему бы просто не нажать RESET? Разбираем гипотезу Черни без греческих букв и магии](https://habr.com/ru/articles/1123950/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123950)
+- [Новогодний розыгрыш для пользователей 1С и Postgres Pro](https://habr.com/ru/companies/infostart/articles/1125098/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125098)
+- [Видео загрузилось, а пользователь увидел ошибку: как мы искали причину в своём приложении](https://habr.com/ru/articles/1125084/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125084)
+- [Я только посмотреть: как в Argo CD права на чтение превращаются в уязвимость](https://habr.com/ru/articles/1125044/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125044)
 <!-- BLOG-POST-LIST:END -->
 
 ---
