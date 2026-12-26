@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Как поженить managed K8s и дешевые ноды хостеров, и получить мультиоблачный GPU failover в подарок](https://habr.com/ru/articles/1125372/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125372)
-- [[recovery mode] Алеметрия. От исследования интерпретаций ИИ к контролю обоснованности выводов](https://habr.com/ru/articles/1125356/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125356)
-- [Один лишний байт. Откуда Lean 4 берёт гипотезу индукции?](https://habr.com/ru/articles/1125320/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125320)
-- [[52.2026] Обзор новых правил безопасности в пакетных индексах и менеджерах](https://habr.com/ru/companies/codescoring/articles/1125314/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125314)
-- [Сравнительный анализ кроссплатформенных MQTT‑библиотек и разработка собственного решения с поддержкой ОС Аврора](https://habr.com/ru/articles/1125310/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125310)
+- [Вайб-кодинг как нечаянный копипаст](https://habr.com/ru/articles/1125444/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125444)
+- [Очередь на PostgreSQL с SKIP LOCKED. Как опоздавший воркер снял чужой резерв](https://habr.com/ru/articles/1125430/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125430)
+- [Приложение «VK Видео» скрытно появилось в AppStore под названием WatchFlow](https://habr.com/ru/articles/1125428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125428)
+- [Я попробовал Claude на Process Forge. Но не распробовал](https://habr.com/ru/articles/1125426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125426)
+- [[Перевод] Как я измерял ускорение в Swift и почему пришлось чередовать замеры](https://habr.com/ru/articles/1122630/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122630)
 <!-- BLOG-POST-LIST:END -->
 
 ---
