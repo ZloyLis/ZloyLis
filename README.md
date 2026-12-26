@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Вайб-кодинг как нечаянный копипаст](https://habr.com/ru/articles/1125444/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125444)
-- [Очередь на PostgreSQL с SKIP LOCKED. Как опоздавший воркер снял чужой резерв](https://habr.com/ru/articles/1125430/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125430)
-- [Приложение «VK Видео» скрытно появилось в AppStore под названием WatchFlow](https://habr.com/ru/articles/1125428/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125428)
-- [Я попробовал Claude на Process Forge. Но не распробовал](https://habr.com/ru/articles/1125426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125426)
-- [[Перевод] Как я измерял ускорение в Swift и почему пришлось чередовать замеры](https://habr.com/ru/articles/1122630/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122630)
+- [Три браузера, три клавиатуры и три гигабайта Яндекса на новом телефоне](https://habr.com/ru/articles/1125504/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125504)
+- [Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов](https://habr.com/ru/articles/1125490/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125490)
+- [Как проверить схему бизнес-процесса после ИИ. Почему 100 % покрытия мало](https://habr.com/ru/articles/1123058/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123058)
+- [BI на стероидах: внедряем ECharts в дашборды на Sigla Vision](https://habr.com/ru/articles/1125488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125488)
+- [Как два корректно работающих процесса уничтожали настройки пользователя](https://habr.com/ru/articles/1124482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124482)
 <!-- BLOG-POST-LIST:END -->
 
 ---
