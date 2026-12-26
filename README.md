@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Три браузера, три клавиатуры и три гигабайта Яндекса на новом телефоне](https://habr.com/ru/articles/1125504/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125504)
-- [Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов](https://habr.com/ru/articles/1125490/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125490)
-- [Как проверить схему бизнес-процесса после ИИ. Почему 100 % покрытия мало](https://habr.com/ru/articles/1123058/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123058)
-- [BI на стероидах: внедряем ECharts в дашборды на Sigla Vision](https://habr.com/ru/articles/1125488/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125488)
-- [Как два корректно работающих процесса уничтожали настройки пользователя](https://habr.com/ru/articles/1124482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124482)
+- [Полная функция Кеплера: как закон движения планет превращает пилу в меандр](https://habr.com/ru/articles/1125456/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125456)
+- [Прошивка иглой и медной проволокой: как в 1969 году собирали память для полёта на Луну](https://habr.com/ru/articles/1125536/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125536)
+- [Аудит публичных MCP-серверов в конце 2026 года: 6 894 мировых эндпоинта против 30 российских продакшен-шлюзов](https://habr.com/ru/articles/1125534/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125534)
+- [Сравнил Qwen4, Glimmer и Mistral Nano на 17 задачах из своего проекта](https://habr.com/ru/articles/1124916/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124916)
+- [Как изобрели современный ИИ](https://habr.com/ru/articles/1122558/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122558)
 <!-- BLOG-POST-LIST:END -->
 
 ---
