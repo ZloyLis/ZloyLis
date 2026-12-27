@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Почему мне так нравится не программировать?](https://habr.com/ru/companies/pt/articles/1121394/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121394)
-- [Топ-10 ошибок, найденных в Go проектах за 2026 год](https://habr.com/ru/companies/pvs-studio/articles/1125746/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125746)
-- [Представлен онлайн проект «Петербург в браузере в масштабе 1:1» на базе реальной карты](https://habr.com/ru/articles/1125730/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125730)
-- [На сколько правильно функционирует портал Госуслуги?](https://habr.com/ru/articles/1125704/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125704)
-- [Как я разрешил тянуть персонажа за пустое место в браузерной игре](https://habr.com/ru/articles/1123722/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123722)
+- [Пример использования Bootstrap](https://habr.com/ru/articles/1125830/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125830)
+- [Синисэ — как еще можно думать о долге](https://habr.com/ru/articles/1122596/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122596)
+- [Что можно вытащить из Android-телефона через один adb: трафик, экран и рекомпозиции](https://habr.com/ru/articles/1125812/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125812)
+- [Айсберг Python: от pickle, spam/eggs до hash&lpar;inf&rpar;](https://habr.com/ru/articles/1125810/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125810)
+- [[Перевод] Улучшение эвристик для поиска пути A*](https://habr.com/ru/articles/1116642/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116642)
 <!-- BLOG-POST-LIST:END -->
 
 ---
