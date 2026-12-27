@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году](https://habr.com/ru/articles/1125570/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125570)
-- [Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам](https://habr.com/ru/articles/1125556/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125556)
-- [Полная функция Кеплера: как закон движения планет превращает пилу в меандр](https://habr.com/ru/articles/1125456/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125456)
-- [Прошивка иглой и медной проволокой: как в 1969 году собирали память для полёта на Луну](https://habr.com/ru/articles/1125536/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125536)
-- [Аудит публичных MCP-серверов в конце 2026 года: 6 894 мировых эндпоинта против 30 российских продакшен-шлюзов](https://habr.com/ru/articles/1125534/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125534)
+- [Obsidian для студента: как бы я организовал учёбу, если бы снова поступил в университет](https://habr.com/ru/articles/1125598/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125598)
+- [Из AppStore удалили WatchFlow — обновлённое приложение «VK Видео»](https://habr.com/ru/articles/1125596/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125596)
+- [Современный ООП в C#: records, primary constructors, field и extension‑блоки — все фичи с C# 9 по C# 14](https://habr.com/ru/articles/1125518/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125518)
+- [Выпуск qBittorrent 5.3.2](https://habr.com/ru/articles/1125166/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125166)
+- [Ржавый WinDbg или демистификация загрузки символов](https://habr.com/ru/articles/1125580/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125580)
 <!-- BLOG-POST-LIST:END -->
 
 ---
