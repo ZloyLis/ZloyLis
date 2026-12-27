@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
+- [Теорема доказана, но никто не понял как: почему математики в ярости от побед ИИ в 2026 году](https://habr.com/ru/articles/1125570/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125570)
+- [Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам](https://habr.com/ru/articles/1125556/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125556)
 - [Полная функция Кеплера: как закон движения планет превращает пилу в меандр](https://habr.com/ru/articles/1125456/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125456)
 - [Прошивка иглой и медной проволокой: как в 1969 году собирали память для полёта на Луну](https://habr.com/ru/articles/1125536/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125536)
 - [Аудит публичных MCP-серверов в конце 2026 года: 6 894 мировых эндпоинта против 30 российских продакшен-шлюзов](https://habr.com/ru/articles/1125534/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125534)
-- [Сравнил Qwen4, Glimmer и Mistral Nano на 17 задачах из своего проекта](https://habr.com/ru/articles/1124916/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124916)
-- [Как изобрели современный ИИ](https://habr.com/ru/articles/1122558/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122558)
 <!-- BLOG-POST-LIST:END -->
 
 ---
