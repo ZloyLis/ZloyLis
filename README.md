@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Obsidian для студента: как бы я организовал учёбу, если бы снова поступил в университет](https://habr.com/ru/articles/1125598/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125598)
-- [Из AppStore удалили WatchFlow — обновлённое приложение «VK Видео»](https://habr.com/ru/articles/1125596/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125596)
-- [Современный ООП в C#: records, primary constructors, field и extension‑блоки — все фичи с C# 9 по C# 14](https://habr.com/ru/articles/1125518/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125518)
-- [Выпуск qBittorrent 5.3.2](https://habr.com/ru/articles/1125166/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125166)
-- [Ржавый WinDbg или демистификация загрузки символов](https://habr.com/ru/articles/1125580/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125580)
+- [Почему мне так нравится не программировать?](https://habr.com/ru/companies/pt/articles/1121394/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121394)
+- [Топ-10 ошибок, найденных в Go проектах за 2026 год](https://habr.com/ru/companies/pvs-studio/articles/1125746/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125746)
+- [Представлен онлайн проект «Петербург в браузере в масштабе 1:1» на базе реальной карты](https://habr.com/ru/articles/1125730/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125730)
+- [На сколько правильно функционирует портал Госуслуги?](https://habr.com/ru/articles/1125704/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125704)
+- [Как я разрешил тянуть персонажа за пустое место в браузерной игре](https://habr.com/ru/articles/1123722/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123722)
 <!-- BLOG-POST-LIST:END -->
 
 ---
