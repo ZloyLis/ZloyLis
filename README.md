@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
+- [Чем заняться в праздники: бесплатные курсы по DevOps, K8s, бизнесу, журналистике, корректуре и т.п. на damn.academy](https://habr.com/ru/articles/1125864/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125864)
+- [Как я за день сделал себе симулятор местоположения](https://habr.com/ru/articles/1125860/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125860)
+- [Как веб-демка на Three.js и WebGL2 за 14 дней довела меня до 3D-движка на Rust и WebGPU](https://habr.com/ru/articles/1125856/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125856)
 - [Пример использования Bootstrap](https://habr.com/ru/articles/1125830/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125830)
 - [Синисэ — как еще можно думать о долге](https://habr.com/ru/articles/1122596/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122596)
-- [Что можно вытащить из Android-телефона через один adb: трафик, экран и рекомпозиции](https://habr.com/ru/articles/1125812/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125812)
-- [Айсберг Python: от pickle, spam/eggs до hash&lpar;inf&rpar;](https://habr.com/ru/articles/1125810/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125810)
-- [[Перевод] Улучшение эвристик для поиска пути A*](https://habr.com/ru/articles/1116642/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116642)
 <!-- BLOG-POST-LIST:END -->
 
 ---
