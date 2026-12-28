@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Чем заняться в праздники: бесплатные курсы по DevOps, K8s, бизнесу, журналистике, корректуре и т.п. на damn.academy](https://habr.com/ru/articles/1125864/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125864)
-- [Как я за день сделал себе симулятор местоположения](https://habr.com/ru/articles/1125860/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125860)
-- [Как веб-демка на Three.js и WebGL2 за 14 дней довела меня до 3D-движка на Rust и WebGPU](https://habr.com/ru/articles/1125856/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125856)
-- [Пример использования Bootstrap](https://habr.com/ru/articles/1125830/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125830)
-- [Синисэ — как еще можно думать о долге](https://habr.com/ru/articles/1122596/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122596)
+- [10 самых интересных ошибок в Java проектах за 2026 год](https://habr.com/ru/companies/pvs-studio/articles/1125926/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125926)
+- [Как мой вымышленный друг Аркадий год платил за «органическую динамику» — и что мы нашли на его сайте за пять минут](https://habr.com/ru/articles/1125378/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125378)
+- [Гипотеза Римана доказана с помощью ИИ: что именно доказано и почему это ещё не конец истории](https://habr.com/ru/articles/1125924/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125924)
+- [Как не утонуть в устаревших зависимостях, когда у тебя десяток репозиториев](https://habr.com/ru/articles/1125804/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125804)
+- [Сколько я заработал в RuStore за год](https://habr.com/ru/articles/1125544/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125544)
 <!-- BLOG-POST-LIST:END -->
 
 ---
