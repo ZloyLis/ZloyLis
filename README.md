@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [10 самых интересных ошибок в Java проектах за 2026 год](https://habr.com/ru/companies/pvs-studio/articles/1125926/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125926)
-- [Как мой вымышленный друг Аркадий год платил за «органическую динамику» — и что мы нашли на его сайте за пять минут](https://habr.com/ru/articles/1125378/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125378)
-- [Гипотеза Римана доказана с помощью ИИ: что именно доказано и почему это ещё не конец истории](https://habr.com/ru/articles/1125924/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125924)
-- [Как не утонуть в устаревших зависимостях, когда у тебя десяток репозиториев](https://habr.com/ru/articles/1125804/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125804)
-- [Сколько я заработал в RuStore за год](https://habr.com/ru/articles/1125544/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125544)
+- [Почему известность вашего IT-стартапа может ничего не стоить](https://habr.com/ru/articles/1126316/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126316)
+- [Я заставил четырёх гуру рынка разметить один график. А потом подсунул им перетасованную колоду](https://habr.com/ru/articles/1126312/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126312)
+- [[Перевод] 31 декабря заканчивается OSS-поддержка Spring Boot 4.0](https://habr.com/ru/articles/1126306/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126306)
+- [«fetch failed»: заказ прошёл или нет?](https://habr.com/ru/articles/1123518/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123518)
+- [Чем хорош TypeScript и чем мы за это расплачиваемся](https://habr.com/ru/companies/T1Holding/articles/1126234/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126234)
 <!-- BLOG-POST-LIST:END -->
 
 ---
