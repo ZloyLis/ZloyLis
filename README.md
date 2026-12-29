@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [База данных — часть приложения. Что умеет Database в GigaIDE 2026.2 в Community-режиме](https://habr.com/ru/companies/sberbank/articles/1125120/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125120)
-- [HighLoad – кризис идентичности разработчиков](https://habr.com/ru/companies/oleg-bunin/articles/1126080/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126080)
-- [Сколько часов длится 1 января в России? Девять вопросов о времени](https://habr.com/ru/articles/1126386/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126386)
-- [Как я хотел подключить Tion 4S к Home Assistant и полез пересобирать ядро Linux](https://habr.com/ru/articles/1126532/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126532)
-- [Что сделать в 30, чтобы остаться востребованным в 60](https://habr.com/ru/articles/1126526/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126526)
+- [Databasus в 2026-м: физические бэкапы PostgreSQL, независимость от 1-го ЦОДа и open source без PRов из-за вайбкодеров](https://habr.com/ru/articles/1126758/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126758)
+- [1090 МГц, PPM и код Гиллама: декодируем сигналы самолётов ADS-B на чистом Python](https://habr.com/ru/articles/1126786/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126786)
+- [Как из рогатки на Canvas выросла 3D‑игра с кооперативом](https://habr.com/ru/articles/1126810/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126810)
+- [Мессенджер «Молния» от китайской Passion и «Ред Софт» стал бесплатным в RuStore, кто купил его ранее получит Premium](https://habr.com/ru/articles/1126782/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126782)
+- [HighLoad на пяти пользователях: что показал смоллтех в Москве](https://habr.com/ru/companies/oleg-bunin/articles/1124858/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124858)
 <!-- BLOG-POST-LIST:END -->
 
 ---
