@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Почему известность вашего IT-стартапа может ничего не стоить](https://habr.com/ru/articles/1126316/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126316)
-- [Я заставил четырёх гуру рынка разметить один график. А потом подсунул им перетасованную колоду](https://habr.com/ru/articles/1126312/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126312)
-- [[Перевод] 31 декабря заканчивается OSS-поддержка Spring Boot 4.0](https://habr.com/ru/articles/1126306/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126306)
-- [«fetch failed»: заказ прошёл или нет?](https://habr.com/ru/articles/1123518/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123518)
-- [Чем хорош TypeScript и чем мы за это расплачиваемся](https://habr.com/ru/companies/T1Holding/articles/1126234/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126234)
+- [Проигрыватель Voice для аудиокниг](https://habr.com/ru/articles/1126424/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126424)
+- [Мой навигатор переехал на Android и научился подсказывать другим навигаторам, где вы находитесь](https://habr.com/ru/articles/1126422/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126422)
+- [Новогодний детектив: дело о четырёх пропавших инструкциях](https://habr.com/ru/articles/1126296/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126296)
+- [Я исправил главный недостаток C#](https://habr.com/ru/articles/1126402/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126402)
+- [Как ИИ освоил бюрократию: 60 PR и ни одного выката](https://habr.com/ru/articles/1126396/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126396)
 <!-- BLOG-POST-LIST:END -->
 
 ---
