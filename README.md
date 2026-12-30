@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Первая научная история native языков 2026 года](https://habr.com/ru/articles/1127152/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127152)
-- [C++: nonsense-cost abstractions](https://habr.com/ru/articles/1127144/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127144)
-- [Взлом энтропийного парадокса Рукописи Войнича: моделируем 9-розеточную вольвеллу и номенклатор XV века на Python](https://habr.com/ru/articles/1124452/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124452)
-- [Художественные возможности QR-кодов](https://habr.com/ru/articles/1126984/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126984)
-- [[recovery mode] Как я за два месяца разработал SMM‑панель с помощью AI](https://habr.com/ru/articles/1127108/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127108)
+- [Календарная сезонность доходности BTC и ETH](https://habr.com/ru/articles/1127216/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127216)
+- [[Перевод] Паттерны проектирования API, о которых вам никто не расскажет](https://habr.com/ru/articles/1127206/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127206)
+- [40 сломанных сканер-колец за год: как, решая проблему учёта, я создал ТСД за 3000 ₽](https://habr.com/ru/articles/1127204/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127204)
+- [Полностью рабочая коза, проверено программистами](https://habr.com/ru/articles/1127022/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127022)
+- [80 ГБ HBM2 по цене одной RTX 3090](https://habr.com/ru/articles/1127194/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127194)
 <!-- BLOG-POST-LIST:END -->
 
 ---
