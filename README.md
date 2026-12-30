@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик](https://habr.com/ru/articles/1126854/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126854)
-- [TrustLang — безопасный C++ без переписывания проекта](https://habr.com/ru/articles/1126846/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126846)
-- [Ужасы цифровой обработки сигналов &lpar;квазиматематические опусы&rpar;](https://habr.com/ru/articles/1126822/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126822)
-- [Обновления Tatarnetes, Kyvernetria, Mansplainetes и Misogynetes: скачки деплойментов и письма на глиняных табличках](https://habr.com/ru/articles/1126832/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126832)
-- [Насколько Astra 6.3 дороже Sol 6.2 по подписке?](https://habr.com/ru/articles/1126830/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126830)
+- [Часть 2. Невидимый налог на разработку: как мы перестали его платить с Coder](https://habr.com/ru/articles/1107142/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107142)
+- [pg_anon 1.13.0 — меньше ручной работы при маскировании данных в PostgreSQL &lpar;инструмент open-source&rpar;](https://habr.com/ru/companies/tantor/articles/1126824/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126824)
+- [Когда Python встречается с оптикой: как KivyMD объединил Material Design 3 и iOS Liquid Glass](https://habr.com/ru/articles/1126922/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126922)
+- [Номер недели в Python. Из-за d.year шесть заказов попали в 53-ю неделю 2027 года](https://habr.com/ru/articles/1126912/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126912)
+- [Как я разделил задачи и контекст между AI-агентами](https://habr.com/ru/articles/1126910/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126910)
 <!-- BLOG-POST-LIST:END -->
 
 ---
