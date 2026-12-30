@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Часть 2. Невидимый налог на разработку: как мы перестали его платить с Coder](https://habr.com/ru/articles/1107142/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107142)
-- [pg_anon 1.13.0 — меньше ручной работы при маскировании данных в PostgreSQL &lpar;инструмент open-source&rpar;](https://habr.com/ru/companies/tantor/articles/1126824/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126824)
-- [Когда Python встречается с оптикой: как KivyMD объединил Material Design 3 и iOS Liquid Glass](https://habr.com/ru/articles/1126922/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126922)
-- [Номер недели в Python. Из-за d.year шесть заказов попали в 53-ю неделю 2027 года](https://habr.com/ru/articles/1126912/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126912)
-- [Как я разделил задачи и контекст между AI-агентами](https://habr.com/ru/articles/1126910/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126910)
+- [Первая научная история native языков 2026 года](https://habr.com/ru/articles/1127152/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127152)
+- [C++: nonsense-cost abstractions](https://habr.com/ru/articles/1127144/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127144)
+- [Взлом энтропийного парадокса Рукописи Войнича: моделируем 9-розеточную вольвеллу и номенклатор XV века на Python](https://habr.com/ru/articles/1124452/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124452)
+- [Художественные возможности QR-кодов](https://habr.com/ru/articles/1126984/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126984)
+- [[recovery mode] Как я за два месяца разработал SMM‑панель с помощью AI](https://habr.com/ru/articles/1127108/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127108)
 <!-- BLOG-POST-LIST:END -->
 
 ---
