@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Databasus в 2026-м: физические бэкапы PostgreSQL, независимость от 1-го ЦОДа и open source без PRов из-за вайбкодеров](https://habr.com/ru/articles/1126758/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126758)
-- [1090 МГц, PPM и код Гиллама: декодируем сигналы самолётов ADS-B на чистом Python](https://habr.com/ru/articles/1126786/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126786)
-- [Как из рогатки на Canvas выросла 3D‑игра с кооперативом](https://habr.com/ru/articles/1126810/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126810)
-- [Мессенджер «Молния» от китайской Passion и «Ред Софт» стал бесплатным в RuStore, кто купил его ранее получит Premium](https://habr.com/ru/articles/1126782/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126782)
-- [HighLoad на пяти пользователях: что показал смоллтех в Москве](https://habr.com/ru/companies/oleg-bunin/articles/1124858/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124858)
+- [Металл против архитектуры — как я с DeepSeek починил компиляцию DOSBox 0.63 для Visual C++ 6.0 и понял, что это тупик](https://habr.com/ru/articles/1126854/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126854)
+- [TrustLang — безопасный C++ без переписывания проекта](https://habr.com/ru/articles/1126846/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126846)
+- [Ужасы цифровой обработки сигналов &lpar;квазиматематические опусы&rpar;](https://habr.com/ru/articles/1126822/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126822)
+- [Обновления Tatarnetes, Kyvernetria, Mansplainetes и Misogynetes: скачки деплойментов и письма на глиняных табличках](https://habr.com/ru/articles/1126832/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126832)
+- [Насколько Astra 6.3 дороже Sol 6.2 по подписке?](https://habr.com/ru/articles/1126830/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126830)
 <!-- BLOG-POST-LIST:END -->
 
 ---
