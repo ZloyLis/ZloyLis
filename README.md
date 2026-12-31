@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Почему вы гарантированно проиграете в казино и лотерею: ловушки мозга, на которых зарабатывают миллиарды](https://habr.com/ru/articles/1127234/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127234)
-- [Вайбкодинг 2026: Итоги года](https://habr.com/ru/articles/1127230/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127230)
-- [Как Silero научила Supertonic 3 говорить по-русски](https://habr.com/ru/articles/1127224/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127224)
-- [Календарная сезонность доходности BTC и ETH](https://habr.com/ru/articles/1127216/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127216)
-- [[Перевод] Паттерны проектирования API, о которых вам никто не расскажет](https://habr.com/ru/articles/1127206/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127206)
+- [Anthropic в центре скандалов, работа над ошибками в GPT-6.3, уязвимости в криптографии: главные события в ИИ за декабрь](https://habr.com/ru/companies/magnus-tech/articles/1127222/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127222)
+- [[Перевод] Как создавать образы контейнеров, не прибегая к Dockerfiles](https://habr.com/ru/articles/1127266/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127266)
+- [Тайна самого дешёвого кнопочника с Ozon: трехъядерный процессор за 500 рублей](https://habr.com/ru/articles/1127260/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127260)
+- [Java4Shell &lpar;CVE-2026-114938&rpar;: как низкоуровневая ошибка в HotSpot сломала миф о «безопасной» Java](https://habr.com/ru/companies/avito/articles/1124014/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124014)
+- [Как сменить провайдера в OpenCode, сохранить часть диалога и не отправить старую версию файла](https://habr.com/ru/articles/1127244/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127244)
 <!-- BLOG-POST-LIST:END -->
 
 ---
