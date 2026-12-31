@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Anthropic в центре скандалов, работа над ошибками в GPT-6.3, уязвимости в криптографии: главные события в ИИ за декабрь](https://habr.com/ru/companies/magnus-tech/articles/1127222/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127222)
-- [[Перевод] Как создавать образы контейнеров, не прибегая к Dockerfiles](https://habr.com/ru/articles/1127266/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127266)
-- [Тайна самого дешёвого кнопочника с Ozon: трехъядерный процессор за 500 рублей](https://habr.com/ru/articles/1127260/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127260)
-- [Java4Shell &lpar;CVE-2026-114938&rpar;: как низкоуровневая ошибка в HotSpot сломала миф о «безопасной» Java](https://habr.com/ru/companies/avito/articles/1124014/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124014)
-- [Как сменить провайдера в OpenCode, сохранить часть диалога и не отправить старую версию файла](https://habr.com/ru/articles/1127244/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127244)
+- [[recovery mode] Ушёл с Excel и собрал свою бухгалтерию на Kotlin Multiplatform: Android, Desktop, Web и платный PRO на самозанятого](https://habr.com/ru/articles/1127342/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127342)
+- [Что переживает поворот экрана в Compose — remember, retain и rememberSaveable](https://habr.com/ru/articles/1127334/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127334)
+- [Эволюция RxJS](https://habr.com/ru/articles/1007472/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1007472)
+- [Опус, сделай мне единорога. Или кого всё-таки уволят в 2027 году](https://habr.com/ru/articles/1127328/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127328)
+- [«Психолог ставит время, клиенту приходит письмо — и всё». Как мы делали CRM на Python и SQLite](https://habr.com/ru/articles/1127326/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127326)
 <!-- BLOG-POST-LIST:END -->
 
 ---
