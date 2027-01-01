@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
+- [Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android](https://habr.com/ru/articles/1127350/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127350)
+- [Под капотом хеш таблиц С++: почему boost::unordered_flat_map может быть быстрее std::unordered_map](https://habr.com/ru/articles/1120596/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120596)
+- [Почему градиентный спуск идёт зигзагами и когда помогает стандартизация](https://habr.com/ru/articles/1127354/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127354)
 - [[recovery mode] Ушёл с Excel и собрал свою бухгалтерию на Kotlin Multiplatform: Android, Desktop, Web и платный PRO на самозанятого](https://habr.com/ru/articles/1127342/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127342)
 - [Что переживает поворот экрана в Compose — remember, retain и rememberSaveable](https://habr.com/ru/articles/1127334/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127334)
-- [Эволюция RxJS](https://habr.com/ru/articles/1007472/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1007472)
-- [Опус, сделай мне единорога. Или кого всё-таки уволят в 2027 году](https://habr.com/ru/articles/1127328/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127328)
-- [«Психолог ставит время, клиенту приходит письмо — и всё». Как мы делали CRM на Python и SQLite](https://habr.com/ru/articles/1127326/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127326)
 <!-- BLOG-POST-LIST:END -->
 
 ---
