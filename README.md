@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Вышло обновление 7-Zip 26.07](https://habr.com/ru/articles/1127182/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127182)
-- [Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android](https://habr.com/ru/articles/1127350/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127350)
-- [Под капотом хеш-таблиц С++: почему boost::unordered_flat_map может быть быстрее std::unordered_map](https://habr.com/ru/articles/1120596/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120596)
-- [Почему градиентный спуск идёт зигзагами и когда помогает стандартизация](https://habr.com/ru/articles/1127354/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127354)
-- [[recovery mode] Ушёл с Excel и собрал свою бухгалтерию на Kotlin Multiplatform: Android, Desktop, Web и платный PRO на самозанятого](https://habr.com/ru/articles/1127342/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127342)
+- [AI‑подборщик рыболовных снастей за выходные: React + n8n + Groq + Supabase. Архитектура, проблемы с которыми столкнулся](https://habr.com/ru/articles/1127440/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127440)
+- [От Roon к SonaRelay: как я вывел Яндекс Музыку из браузера на домашний Hi‑Fi](https://habr.com/ru/articles/1127426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127426)
+- [Цифровые двойники, стиральная машина и реальный завод: зачем производству классическая математика](https://habr.com/ru/articles/1116578/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116578)
+- [«Такое уже репортили». Как я воспроизвёл уязвимость FFmpeg в Telegram для iOS и остался без bounty](https://habr.com/ru/articles/1127414/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127414)
+- [43 билета по матану, или как я превратил Raspberry Pi в семейный сервер ИИ-агентов](https://habr.com/ru/articles/1127412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127412)
 <!-- BLOG-POST-LIST:END -->
 
 ---
