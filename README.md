@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [AI‑подборщик рыболовных снастей за выходные: React + n8n + Groq + Supabase. Архитектура, проблемы с которыми столкнулся](https://habr.com/ru/articles/1127440/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127440)
-- [От Roon к SonaRelay: как я вывел Яндекс Музыку из браузера на домашний Hi‑Fi](https://habr.com/ru/articles/1127426/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127426)
-- [Цифровые двойники, стиральная машина и реальный завод: зачем производству классическая математика](https://habr.com/ru/articles/1116578/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1116578)
-- [«Такое уже репортили». Как я воспроизвёл уязвимость FFmpeg в Telegram для iOS и остался без bounty](https://habr.com/ru/articles/1127414/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127414)
-- [43 билета по матану, или как я превратил Raspberry Pi в семейный сервер ИИ-агентов](https://habr.com/ru/articles/1127412/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127412)
+- [Jetpack Compose. Почему фильтр пережил поворот экрана, но сбросился после возврата](https://habr.com/ru/articles/1127498/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127498)
+- [KaraAj 1.0.0: как я написал язык программирования на карачаево-балкарском с лексером, парсером Пратта и горутинами](https://habr.com/ru/articles/1127484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127484)
+- [Так ли важен порядок полей в таблице в MS SQL и PostgreSQL?](https://habr.com/ru/articles/1127482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127482)
+- [Codex отправлял в OpenAI исходный код пользователей даже при отключённой аналитике](https://habr.com/ru/articles/1127476/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127476)
+- [Повесил три нейросети на один движок в Android и поймал трёхкратное замедление от «правильной» настройки потоков](https://habr.com/ru/articles/1127436/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127436)
 <!-- BLOG-POST-LIST:END -->
 
 ---
