@@ -35,11 +35,11 @@ ___
 #### 💬 Свежее с habr.com:
 
 <!-- BLOG-POST-LIST:START -->
-- [Jetpack Compose. Почему фильтр пережил поворот экрана, но сбросился после возврата](https://habr.com/ru/articles/1127498/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127498)
-- [KaraAj 1.0.0: как я написал язык программирования на карачаево‑балкарском с лексером, парсером Пратта и горутинами](https://habr.com/ru/articles/1127484/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127484)
-- [Так ли важен порядок полей в таблице в MS SQL и PostgreSQL?](https://habr.com/ru/articles/1127482/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127482)
-- [Codex отправлял в OpenAI исходный код пользователей даже при отключённой аналитике](https://habr.com/ru/articles/1127476/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127476)
-- [Повесил три нейросети на один движок в Android и поймал трёхкратное замедление от «правильной» настройки потоков](https://habr.com/ru/articles/1127436/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127436)
+- [Архив в котике, шкаф в телефоне и следы в фотографиях](https://habr.com/ru/articles/1127566/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127566)
+- [У меня зазвонил телефон](https://habr.com/ru/articles/1127562/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127562)
+- [Как я собирал модели самолётов по чертежам и учил их летать прям в браузере](https://habr.com/ru/articles/1127554/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127554)
+- [Как запихнуть шахматный движок в 1 КБ — и обыграть им современные флагманские нейросети](https://habr.com/ru/articles/1127548/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127548)
+- [Вредоносное ПО для iPhone стало использовать логотипы известных брендов](https://habr.com/ru/articles/1127528/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1127528)
 <!-- BLOG-POST-LIST:END -->
 
 ---
